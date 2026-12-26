@@ -1,0 +1,4 @@
+Slice,Number of Reviews,Number of Tokens,Perplexity,Difference from Overall (%)
+Overall Test Set,500,133757,642.1593703969971,0.0
+Long Reviews,135,70816,689.0186613705969,7.297143533797581
+Shorter Reviews,365,62941,593.2360843565967,-7.618558304327934

@@ -1,0 +1,3 @@
+Model,Dataset,Accuracy,Macro Precision,Macro Recall,Macro F1
+Fine-Tuned DistilBERT,Validation,0.902,0.9020064321029136,0.902,0.901999607998432
+Fine-Tuned DistilBERT,Testing,0.892,0.8922259221311475,0.892,0.8919844457601894

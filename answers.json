@@ -1,0 +1,200 @@
+[
+    {
+        "question_id":"Q01",
+        "answer":"According to the retrieved reviews, \"their verbal battles are the best sequences in the movie.\" [IMDB_04762]; \"i really enjoyed the monster fight at the end between [person] and viras.\" [IMDB_04940].",
+        "cited_review_ids":[
+            "IMDB_04762",
+            "IMDB_04940"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q02",
+        "answer":"According to the retrieved reviews, \"i saw true crime when it was first released back in the mid-nineties and i have watched it many times since.\" [IMDB_00127]; \"this production, build on real danish crime stories, is a experience through excellent directing, acting on all levels and has a nerve not often seen in crime series.\" [IMDB_00543]; \"only praises and hopes that they get a sadhu agashe in their local police station who will solve all problems and hence let only milk and butter flow all over.\" [IMDB_03255]; \"a movie starring [person]police story' would be on later.\" [IMDB_04834].",
+        "cited_review_ids":[
+            "IMDB_00127",
+            "IMDB_00543",
+            "IMDB_03255",
+            "IMDB_04834"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q03",
+        "answer":"According to the retrieved reviews, \"a thrilling set of two, we get the final installment.\" [IMDB_04844]; \"koyaanisqatsi and powaqqatsi are both beautiful films, but this final installment of the trilogy is a major let down.\" [IMDB_00448]; \"the [PERSON] trilogy is, without a doubt, one of the most brilliant films ever made.\" [IMDB_04821]; \"it keeps being exciting to the final showdown.\" [IMDB_03934]; \"that does not prevent me from enjoying [person]'s ambitious pioneering effort.\" [IMDB_04857].",
+        "cited_review_ids":[
+            "IMDB_04844",
+            "IMDB_00448",
+            "IMDB_04821",
+            "IMDB_03934",
+            "IMDB_04857"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q04",
+        "answer":"According to the retrieved reviews, \"antebellum years and the civil war in particular.\" [IMDB_04211]; \"this movie was made only 48 years after the end of the civil war--most likely in anticipation of the 50th anniversary of the end of the war.\" [IMDB_04655]; \"24 episodes cover the war and what it was like in the countries involved in it.\" [IMDB_04889]; \"captain [person] ([person]) has been sent on a classified mission into cambodia during the vietnam war to assassinate colonel [person] ([person]) as he has gone completely insane and is no longer taking orders.\" [IMDB_02723]; \"u.s. wars in afghanistan and particularly iraq\" [IMDB_00717].",
+        "cited_review_ids":[
+            "IMDB_04211",
+            "IMDB_04655",
+            "IMDB_04889",
+            "IMDB_02723",
+            "IMDB_00717"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q05",
+        "answer":"According to the retrieved reviews, \"starship itself, the landing on the planet's alien surface, the descent via extensor stairs, the first view of the landscape, the approach of the rocket-sled, dr. [person]'s house seen from without and from within, the underground complex and its wonders, the setup of the weaponry, the battle with the monster, the final approach of the unseen destroyer,the escape from the doomed planet--all these\" [IMDB_00337].",
+        "cited_review_ids":[
+            "IMDB_00337"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q06",
+        "answer":"According to the retrieved reviews, \"the best performance is given by the rock and it's nice to see him in a different type of role.\" [IMDB_00868]; \"as if she's playing the part via [person] [person] oeuvre.\" [IMDB_00539].",
+        "cited_review_ids":[
+            "IMDB_00868",
+            "IMDB_00539"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q07",
+        "answer":"According to the retrieved reviews, \"the sympathy of the character racked and ruined by the cruelties of that order, of necessity trapped in the enclosed world of the theatre; and the knowledge we have of how much of it all would be swept away after the war makes this film all the more poignant, for all its flaws.\" [IMDB_02297]; \"it has some events that seem forced and unlikely, like when [person] (crudup once again as the 'lost, vacant, and kind of dull' male) and [person] find a map of the us in kind of an unbelievable place.\" [IMDB_03523]; \"the film does not build the characters, or the rapport between them, enough to make sure that their relationship makes sense.\" [IMDB_01402].",
+        "cited_review_ids":[
+            "IMDB_02297",
+            "IMDB_03523",
+            "IMDB_01402"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q08",
+        "answer":"According to the retrieved reviews, \"i liked about the characters is the true and nicely mixed personalities: shadow (the oldest, a golden retriever) he's the wise one, filled with the wisdom and mindset of any dog, chance (the american bulldog puppy) is basically a puppy with a witty side, the comical character; and sassy (the hymilayan cat) she's the real cat who shows what a real cat will\" [IMDB_01450]; \"the film really wants to make its case that [person] was evil but does anyone need a movie to convince them that [person] was evil?\" [IMDB_00714]; \"it's dreadful, but ... cat [person] fans are given the opportunity to see the woman who inspired the lovely song \"lady d'arbanville\" on his album \"[person]\", before cat turned into a fatwa-supporting religious zealot.\" [IMDB_02019]; \"cliche \"evil adviser\".\" [IMDB_04381].",
+        "cited_review_ids":[
+            "IMDB_01450",
+            "IMDB_00714",
+            "IMDB_02019",
+            "IMDB_04381"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q09",
+        "answer":"According to the retrieved reviews, \"i love the opening shot of pittsburgh (not baltimore, as another user commented).\" [IMDB_02506]; \"no doubt in honor of the original film's \"angels\" who \"haunted\" the pittsburgh pirates.\" [IMDB_03698]; \"the embarrassment comes from being from the city where they made it...pittsburgh pa!\" [IMDB_02777]; \"(hope it does well at the box office)\" [IMDB_01012]; \"the quality of the animation - especially the opening shot - is incredible.\" [IMDB_00974].",
+        "cited_review_ids":[
+            "IMDB_02506",
+            "IMDB_03698",
+            "IMDB_02777",
+            "IMDB_01012",
+            "IMDB_00974"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q10",
+        "answer":"According to the retrieved reviews, \"i have seen many great low-budget films....in fact some of the best horror classics of all time were low-budget.\" [IMDB_02999]; \"nod to contemporary big budget horror films such as \"i am legend\" (the vincent price version was much better) this film really stands out.\" [IMDB_00853]; \"the team behind this got their stuff together for the sequel and put out a solid, thoroughly enjoyable, hilarious and creative comedy that will keep everyone on the edge of their seats the whole way through.\" [IMDB_01868]; \"i watched it, not really expecting much from an obviously low budget production.\" [IMDB_03873].",
+        "cited_review_ids":[
+            "IMDB_02999",
+            "IMDB_00853",
+            "IMDB_01868",
+            "IMDB_03873"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q11",
+        "answer":"According to the retrieved reviews, \"i like a happy ending as much as the next guy, but sometimes it's better to portray things in a more realistic manner, and i thought brokedown palace did this very well.\" [IMDB_02721]; \"terrible acting, dialogue that was unimaginative and pathetic (let alone completely inappropriate for supposedly being in the 1800s), and oh, did i mention a battery pack prominently displayed on the back of one of the characters?\" [IMDB_01430]; \"i particularly liked the ending where the colonel recites the end of kipling's poem over the body of [person] and tells the \"untouchable\" \"you're a better man than i am [person] din\"they don't make movies of this character today.the only cast member that is still alive today is [person]\" [IMDB_02391]; \"The relationship of them become affect by the feeling of guilty and the investigation of the police.\" [IMDB_03588].",
+        "cited_review_ids":[
+            "IMDB_02721",
+            "IMDB_01430",
+            "IMDB_02391",
+            "IMDB_03588"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q12",
+        "answer":"According to the retrieved reviews, \"i couldn't identify with the thirtysomethings in the film, i felt that the story, characters, and movie in general were top notch.\" [IMDB_01739]; \"life itself and how people go about dealing with it, the highs and lows, and how they attempt to sometimes help others deal with their lives (which does not seem to work out very well).\" [IMDB_04089].",
+        "cited_review_ids":[
+            "IMDB_01739",
+            "IMDB_04089"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q13",
+        "answer":"According to the retrieved reviews, \"low budget\" [IMDB_02999]; \"you are going to get the trolls (or just ignorant people) who don't understand what constitutes a good film and rip on low budget work because they have no idea what went into it.\" [IMDB_03895]; \"the filmmakers obviously didn't know how to make the most of their low budget and the script seems as if it was turned out in one or two days.\" [IMDB_02141]; \"good acting, fine special effects, and comedy that transcends the \"gamer\" knowledge-base and do so on a low budget.\" [IMDB_02989].",
+        "cited_review_ids":[
+            "IMDB_02999",
+            "IMDB_03895",
+            "IMDB_02141",
+            "IMDB_02989"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q14",
+        "answer":"According to the retrieved reviews, \"[person] and [person] are also great in this movie, but [person] makes it a great depiction of young people trying to make it in new york.\" [IMDB_01551]; \"if she was supposed to be a depressive, i think the screenwriter and director neglected to research depressives before making this film because ricci's character was more a depiction of a self-centered, worthless sh!tbag than a victim and survivor of depression.\" [IMDB_02711]; \"the depiction of the hypocritical and sexually starved india is excellent.nothing more to this film.there is a lack of good dialogues(why was the movie in english??).\" [IMDB_02440]; \"the flamboyance combined with the fear of exposure produces the combination of yearning and fear that [person] has to 'step into the footlights', as he does when he makes the announcement about the imminent air raids, a scene that would otherwise be gratuitous, but that is both a symbolic and literal depiction of the man's inner torment.\" [IMDB_02297].",
+        "cited_review_ids":[
+            "IMDB_01551",
+            "IMDB_02711",
+            "IMDB_02440",
+            "IMDB_02297"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q15",
+        "answer":"According to the retrieved reviews, \"this is especially true during that vile little scene when the fencers are combining footwork with 80's pop.\" [IMDB_02206]; \"i couldn't identify with the thirtysomethings in the film, i felt that the story, characters, and movie in general were top notch.\" [IMDB_01739]; \"the greatest and most well thought out of the comic book genre.\" [IMDB_02295].",
+        "cited_review_ids":[
+            "IMDB_02206",
+            "IMDB_01739",
+            "IMDB_02295"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q16",
+        "answer":"I could not find sufficient evidence in the retrieved reviews to answer this question.",
+        "cited_review_ids":[
+
+        ],
+        "abstained":true
+    },
+    {
+        "question_id":"Q17",
+        "answer":"I could not find sufficient evidence in the retrieved reviews to answer this question.",
+        "cited_review_ids":[
+
+        ],
+        "abstained":true
+    },
+    {
+        "question_id":"Q18",
+        "answer":"According to the retrieved reviews, \"no love, energy, electricity on screen\" [IMDB_04271]; \"a decade after \"frontline\" aired on the abc, near as i can tell, \"current affairs\" programmes are still using the same tricks over and over.\" [IMDB_03876].",
+        "cited_review_ids":[
+            "IMDB_04271",
+            "IMDB_03876"
+        ],
+        "abstained":false
+    },
+    {
+        "question_id":"Q19",
+        "answer":"I could not find sufficient evidence in the retrieved reviews to answer this question.",
+        "cited_review_ids":[
+
+        ],
+        "abstained":true
+    },
+    {
+        "question_id":"Q20",
+        "answer":"According to the retrieved reviews, \"3lbs is obviously just a self indulgent programme for [person] to be a producer\/moody deep doctor.\" [IMDB_04213].",
+        "cited_review_ids":[
+            "IMDB_04213"
+        ],
+        "abstained":false
+    }
+]

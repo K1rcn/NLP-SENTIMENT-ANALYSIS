@@ -1,0 +1,9 @@
+Sentence,Sentiment Score,Predicted Sentiment
+This movie was excellent.,0.5625,positive
+This movie was terrible.,-0.25,negative
+This movie was not good.,-0.3125,negative
+This movie was not bad.,0.375,positive
+I really loved this movie.,0.5625,positive
+I hated this boring movie.,-0.25,negative
+The acting was good but the story was terrible.,0.09375,positive
+This is a movie.,0.125,positive

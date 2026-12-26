@@ -1,0 +1,993 @@
+[
+    {
+        "question_id":"Q01",
+        "retriever":"tfidf",
+        "question":"What makes the verbal battles between the two former vaudeville performers enjoyable?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"their verbal battles are the best sequences in the movie.\" [IMDB_04762]; \"i really enjoyed the monster fight at the end between [person] and viras.\" [IMDB_04940].",
+        "cited_review_ids":[
+            "IMDB_04762",
+            "IMDB_04940"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_04762",
+                "review_text":"an old vaudeville team of [person] ([person]) and [person] ([person]) were one of the best known but they broke up hating each other. over 20 years later they agree to get together for a tv special...but find out they still hate each other. [person]'s nephew\/agent ([person]) tries to get them to work together. a big hit in its day and it won [person] an [person] for best supporting actor. i (somewhat) liked it. it was written by [person] so its non-stop one-liners. some of it was funny but making jokes of [person] and [person]'s senility was not. also i never liked matthau. i never thought he was a good actor and something about him just rubbed me the wrong way. also his character here is so caustic you get sick of him quickly. all that aside this was fun. [person] is just great tossing off one-liners with ease and even matthau was good matching him. their verbal battles are the best sequences in the movie. also [person] is very good as [person]'s nephew trying to get the two of them to work with each other. for me it's worth seeing for [person] alone. this jump started his career in a big way and two years later he had another hit with \"oh god\". so, this is good. just good--not great. matthau's character really makes this hard to love. i give it a 7."
+            },
+            {
+                "review_id":"IMDB_04940",
+                "review_text":"gamera vs viras was made lazily and much of it suffers as a result. space aliens try to take over earth and are stopped by [person]. so they send another ship that manages to kidnap two young boys. the aliens then take control of [person] and get him to attack mankind. first of all i must say that i really enjoyed the monster fight at the end between [person] and viras. viras looks like a big squid with a beak. he has no energy weopons and does not shoot any rays out but he can close the apendages on top of his head to make a sharp pointy weopon. so overall this is not a bad monster for [person] to fight and is decent. viras really injures [person] badly by stabbing his underside of his shell with his pointy head and i am surprised [person] was able to survive this. unfortunately gamera vs viras decided to use footage from previous [person] films to fill time for this film. they re show the battles between [person] and barugon and [person] and gaos when the aliens look at gameras past battles. however when they show [person]'s battles with gaos they show the battle between [person] and gaos in the city first, then they show the final battle between the two. after they show re used footage of the final battle between [person] and gaos they show the first battle between [person] and gaos!!! talk about showing the battles in non chronological order. they did not even need to show the first battle they should have just stopped after they showed the final battle between the two. another issue is that they decide to re show footage of [person] attacking cities when the aliens order him to attack tokyo. so they show the scene from \"[person] vs barugon\" where he destroys the dam. after the show scenes from \"gamera the invincible\" which is a huge issue for me. mainly due to the fact that \"gamera the invincible\" was in black and white!!!! using stock footage from a black and white film in a color film is really lazy and that is not a good thing. also the dubbing is bad once again. the two little kids are not that annoying but it would be nice to see a [person] film that did not involve little kids. so the over use of footage from other [person] is a deterrant to this film. the final fight is awesome so basically i recommend skipping to the final ten minutes and watching this film. the rest is something that has already been seen before."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q01",
+        "retriever":"word2vec",
+        "question":"What makes the verbal battles between the two former vaudeville performers enjoyable?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"some of the american vaudeville humour, the slapstick not the witty banter, clash with wodehouse's british sense of humour.\" [IMDB_03158]; \"even the silken robes and dresses worn by [person] become living parts of the movie, whether in romantic sequences or battle scenes the ever present silk flows across the screen.\" [IMDB_02298]; \"this is an enjoyable film with a fairly simple but worthwhile plot that provides plenty of entertainment.\" [IMDB_01401]; \"the choreography is fantastic throughout, whether for fighting or slapstick comedy and [person] performance, as are the others, particularly the sympathetic monk work perfectly for the material.\" [IMDB_00406].",
+        "cited_review_ids":[
+            "IMDB_03158",
+            "IMDB_02298",
+            "IMDB_01401",
+            "IMDB_00406"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_03158",
+                "review_text":"back when musicals weren't showcases for choreographers, we had wonderful movies such as this one. being a big fan of both wodehouse and [person] i was delighted to finally see this movie. not quite a blend of wodehouse and hollywood, but close enough. some of the american vaudeville humour, the slapstick not the witty banter, clash with wodehouse's british sense of humour. but on the whole, the american style banter makes the american characters seem real rather than cardboard caricatures. some inventive staging for the dance numbers, including the wonderful fairground with revolving floors and funhouse mirrors, more than make up for the lack of a [person] over the top dance number. they seem a lot more realistic, if you could ever imagine people starting to sing and dance as realistic. the lack of [person] and [person] don't hurt the movie, instead they allow different character dynamics to emerge. it's also nice not to have a wise cracking, headstrong love interest. instead we have a gentle headstrong love interest, far more in keeping with wodehouses' young aristocratic females."
+            },
+            {
+                "review_id":"IMDB_02298",
+                "review_text":"by 1987 hong kong had given the world such films as [person] `encounters of the spooky kind' chow yun fat in [person] iconic `a better tomorrow', `zu warriors' and the classic `mr vampire'. [person] was having international success on video, but it was with `a chinese ghost story' that hk cinema had its first real crossover theatrical hit in the west for many years. western filmgoers had never seen anything like it. it was a film that took various ingredients that hk cinema had used for years (flying swordsman, wildly choreographed martial arts and the supernatural) and blended them to create a film that was unique in its look, feel and execution. forget the poor and unnecessary sequels it spawned, this is the original and best. director siu-tung ching (still best known as an action choreographer on such films as woo's `a better tomorrow 2'\/'the [person]') has, under the watchful eye of legendary producer [person], created a masterpiece of fantasy\/horror cinema. and with such an expert crew at his disposal (no less than 6 martial arts coordinators) the chances of the film being anything but wonderful would be unthinkable. the editing by the amazingly prolific [person] (who wrote\/directed `the bride with white hair 2' and edited such classic titles as `a better tomorrow 1\/2\/3', `hardboiled' and the cult hit `the club') is quite simply a work of genius. his crafting of the perfectly choreographed high flying, tree climbing sword fights makes them some of the best hk cinema has ever created. fast moving, outlandish but never confusing they are, even today, the pinnacle of their art. the crew of cinematographers have also done miracles. this is a film where every shot is an expertly crafted painting. where wonderful blue tinged night sequences, shrouded in an ever-present ghostly fog, are the breathtaking platform for our story to unfold. it's a film where everything is used to weave a dreamlike beauty. even the silken robes and dresses worn by [person] become living parts of the movie, whether in romantic sequences or battle scenes the ever present silk flows across the screen. even a simple scene where [person] tsing changes robes is turned into a thing of fluttering beauty as every skill on the set combines to create a most memorable scene from such a simple act. the sets are also amazing, giving an other worldly sense to the forests, and the temple and harshness to the scorched, flag filled wasteland of hell for the amazing finale. the production design by [person] deserves the highest praise. another major factor to the films success is the music by romeo diaz and [person]. hong kong films have given us some fantastic music and songs that have added so much to the success of a sequence, but on `a chinese ghost story' the music is, quite simply, vital. from the opening song onwards the music becomes as important as the characters. the score is a perfect mixture of modern and traditional instruments. drums, bells and guitars pound away over the action sequences to great effect, but it's in the slower, achingly romantic pieces that it comes into it's own. here; flutes, strings and female choral effects create what are possibly the finest pieces of music heard in an hk film. add to this the female vocal, stunningly beautiful song that plays over tsau-shen's and [person] love making, (nothing is ever seen, but the effect is wonderful. this is lovingly innocent movie romance) and you have a shining example of the power a film's music can have. and we of course have the acting talent. [person] (`a better tomorrow 1 & 2' and a very popular singer) is outstanding as the innocent tax collector. his work in the (thankfully mild) comic sequences is never over the top and his scenes with [person] are played with just the right amount of passion and innocence. joey [person] (who would later be mostly relegated to support roles in films like the chow yun fat\/andy lau classic \"god of gamblers\") has never looked more radiant than how she does here. she is the epitome of ethereal beauty. her portrayal of the tragic [person] is stunning. she shows her characters sadness at what she has become and what she is made to do, but also gives off a subtle eroticism in the scenes where she is luring the men to their gruesome deaths. veteran actor [person] (`mr. [person]', `[person]') is great fun as the wise, brave, but ever so grumpy, [person]. he treads a fine line between the eccentric and the annoying with practised ease. and what so easily could have been a character that could have harmed the film is actually wonderfully entertaining and memorable. but what about the monsters and beasties?, i hear you cry. well they range from the rather crude but fun stop motion\/animatronic zombies that inhabit the temple (resulting in a great running gag with constantly thwarted attempts to munch on the amusingly unsuspecting tsau-shen), to the rather cheesy but surprisingly effective lord black. complete with an arsenal of vicious flying heads, and quite outstanding wire work. most of which has, to this day, never been topped. but the most outstanding effect and creation is the tree spirit's killer tongue. we first encounter this thing with an `evil dead' style rushing camera effect as it powers down its victims throats to deliver a lethal french kiss that turns the victims into zombiefied husks. but later it's shown in all its crazy glory. it can grow so big and long that it shoots through the forest after prey, rips apart trees, wraps itself around buildings and coils it's slimy length around people before picking them up and throwing them against tree trunks!! it can even split open to reveal a fang filled mouth! it's an outrageous idea that given the deeply romantic main plot shouldn't work. but it does, to fantastic and unforgettable effect. so what all this adds up to is a classic example of hong kong movie making. a true team effort that has given us a truly ground breaking movie. it's a film packed with wit, invention, action, monsters, martial arts, ghosts, fantastic ideas, lush visuals, beautiful music, and most important to it's enduring charm, one of cinemas most moving romances."
+            },
+            {
+                "review_id":"IMDB_01401",
+                "review_text":"plunkett & macleane falls into my favourite genre of film (historical action adventure with comedy) which is probably why i rate it so highly. the action centres around a highwayman ([person]) and a layabout 'gentleman' who gets entangled with him and his schemes (macleane). this leads to all sorts of escapades and adventures which are all tinged with comedy. there is also, of course, a love interest. the rest of the cast is made up of a number of vibrant, larger than life characters who add to the atmosphere of the film and show the excesses of the wealthy at this time. this is an enjoyable film with a fairly simple but worthwhile plot that provides plenty of entertainment."
+            },
+            {
+                "review_id":"IMDB_00406",
+                "review_text":"return to the 3th chamber is the comedic sequel to the epic 36th chamber of shaolin, in which [person] played shan te, a young man who became a monk and awesome fighter. in this sequel [person] plays a hapless loser who has to learn [person] after causing his friends to be beaten. he imitates the original [person], tries all manner of tricks to get into shaolin temple to learn and eventually gets some unique skills to fight some bullying bosses. its a classic light hearted martial arts tale, with the ace production values of the shaw brothers and the sure footed direction of [person]. the choreography is fantastic throughout, whether for fighting or slapstick comedy and [person] performance, as are the others, particularly the sympathetic monk work perfectly for the material. the film is less epic or profound than some of the stars other work and there are certainly grander, more violent and sweeping shaw brothers films. but few have such a magical blend of slapstick, unique training and fighting, with a subtle yet warming tale of a useless guy making good. full of light hearted joy, its impossible not to give this the highest score."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q02",
+        "retriever":"tfidf",
+        "question":"What crime-related problems does the ageing police officer encounter?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"i saw true crime when it was first released back in the mid-nineties and i have watched it many times since.\" [IMDB_00127]; \"this production, build on real danish crime stories, is a experience through excellent directing, acting on all levels and has a nerve not often seen in crime series.\" [IMDB_00543]; \"only praises and hopes that they get a sadhu agashe in their local police station who will solve all problems and hence let only milk and butter flow all over.\" [IMDB_03255]; \"a movie starring [person]police story' would be on later.\" [IMDB_04834].",
+        "cited_review_ids":[
+            "IMDB_00127",
+            "IMDB_00543",
+            "IMDB_03255",
+            "IMDB_04834"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_00127",
+                "review_text":"i saw true crime when it was first released back in the mid-nineties and i have watched it many times since. it is a great mystery about [person] (played by [person]), a high school senior in a california town who's classmate's younger sister was tortured and killed by an unknown murderer. [person] (played by [person]), a police cadet who sees how bright she is and they decide to work together to try to find the killer. many suspects in this one. true crime feels very \"true\" or real to me. i read a newsgroup review where someone wrote that total suspension of disbelief is present here and it is so true. [person] is perfect in this role and [person] and [person] do a great job, as do the other actors. the locations are right on and the writer\/director, [person], really captures some of the realities of teenage life and of [person]'s loneliness (see the scene where [person] awakens from the dream sequence after having viewed the photos she took of [person]). i wish verducci would make more movies. i have not seen any other movie quite like true crime. 10\/10"
+            },
+            {
+                "review_id":"IMDB_00543",
+                "review_text":"this production, build on real danish crime stories, is a experience through excellent directing, acting on all levels and has a nerve not often seen in crime series. every episode is a thrill because it's seems like the hole team believe that \"this is my life right now - this murder or murders are my responsibility to solve\" and the output is brilliant. as a viewer, you just have this wonderfully filling of being entertained cause it feels like their focus, on purpose or not, lie on that they wont you to have a good time...:o) don't miss this one, it's just right under 'band of brothers' quality and is a \"must have seen\" experience - what a wonderful crime time !"
+            },
+            {
+                "review_id":"IMDB_03255",
+                "review_text":"he who fights with monsters might take care lest he thereby become a monster. and if you gaze for long into an abyss, the abyss gazes also into you. yes, this is from nietzsche's aphorism 146 from \"beyond good and evil\". and that's what you find at the start of this movie. if you watch the whole movie, you will doubt if it was the message that the ram gopal varma production wanted to pass on. as the scenes crop up one by one, quite violent and at times puke-raking, the viewer is expected to forget the nietzsche quote and think otherwise. that to deal with few people you need dedicated people like [person] who will have the licence to kill anyone, not just writing firs (something unworthy of the police to do, as we are made to believe). when [person] was repealed and the government wanted to pass newer and even more draconian laws, rgv's \"satya\" did the required brain surgery without blood transfusion for the multiplex growing thinking urban crowd whose views matters in a democratic country like india. within a year mcoca was passed. when real life encounter specialist [person]became a monster on the path of fighting them' and was himself booked by mcoca, \"aab tak chhappan\" was made to heed out \"false\" impression among the people about this. with it's \"you have to be a monster to save your nation\" approach. and people consumed it. no questions raised. only praises and hopes that they get a sadhu agashe in their local police station who will solve all problems and hence let only milk and butter flow all over. blood? you can ignore. every time israel attacks palestine or lebanon, we hear voices like \"india must also similarly attack pakistan\". this movie is made for such psychopaths. if you don't give them this, they will probably die out of boredom and lsd and what not. hence this game of the passion of hatred."
+            },
+            {
+                "review_id":"IMDB_04834",
+                "review_text":"version: universal \/ hong kong legends r4 dvd release. cantonese \/ english subtitles once upon a time, five years ago, the world was obsessed with 'the matrix', and i was perhaps one of the few fifteen year olds left who still believed that 'terminator' was better than 'matrix'. i was but a simple teenage boy, looking for a good action movie, and then there was a shining light on a tv station i had never really watched, a little station known as sbs. one night i noticed in the tv guide that a movie starring [person]police story' would be on later. being fifteen, and having only seen 'rumble in the bronx' and 'rush hour', i said... \"wow awesome\" and sat down to watch it, and continually shouted \"wow awesome\" as the movie progressed. two weeks later, after sbs had shown the 'police story' trilogy, i knew i had found my new favourite actor. jackie plays [person], a hong kong cop who busts a major drug-lord, [person] (yuen chor). [person]'s secretary, [person] ([person]), is being held by the police as a witness against [person], and [person] is assigned to protect her. things go bad - reaaaal bad - when [person]'s case is dismissed and he decides he wants [person] and [person] dead. 'police story' is one of the greatest action movies ever, and certainly one of my favourite [person] films. it starts off strong, and ends with one of the most incredible action sequences ever filmed. everything in between is great. however, some of the funny parts may seem a little tasteless to more than a few people... as a story, this is still one of [person]'s better efforts. for an action movie, the story is pretty good, and [person] is a much better actor in this than he is in the acting & plot intensive 'new police story'. this isn't 'miracles', but maybe that's a good thing. 'police story' is one of [person]'s finest works. it got me hooked on [person] movies, and should provide a nice start for any potential [person] fans. the bad news for anyone who sees this first is that [person] movies don't come much better - 10\/10"
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q02",
+        "retriever":"word2vec",
+        "question":"What crime-related problems does the ageing police officer encounter?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"the falcon and the [person] is the true story of two college-age rich kids from l.a. who become spies for the soviet union.\" [IMDB_04601]; \"the local police have bungled the case for a few years, so now the fbi has taken over.\" [IMDB_02987].",
+        "cited_review_ids":[
+            "IMDB_04601",
+            "IMDB_02987"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_04601",
+                "review_text":"the falcon and the [person] is the true story of two college-age rich kids from l.a. who become spies for the soviet union. one, played by [person], is already a drug smuggler up to his eyeballs in trouble. the other, played by hutton, lands a position at an aerospace firm where his job is to man a top-secret cable facility. there he learns of some of the dirty tricks employed by the cia on foreigners that america doesn't like. don't forget that the movie is set the early 70s, the time of vietnam and watergate. appalled at what he's learned, the hutton character decides to betray his country and convinces his buddy to join him. neither of them is long on brains, it is not long before they're way in over their heads with no way out. this is not a thriller, and is rather slowly paced. if this is not a problem for you, then it is well worth the rental."
+            },
+            {
+                "review_id":"IMDB_02987",
+                "review_text":"this homemade horror movie tells the story of a dude who kills people using the motif of stories by [person]. the local police have bungled the case for a few years, so now the fbi has taken over. they know exactly who the guy is, but apparently no one has thought to swing by his house, because that's where he's hanging out, running around in his vintage clothing and torturing the random locals. so fbi-chick gets kidnapped, which involves her father, the former lead investigator from the local police. to top it all off, a pack of wacky college kids have decided to camp out at the house and smoke a bunch of weed. mostly, the fbi agent winds up shrieking and running around like a little girl, and not a single one of the burly college boys thinks to just stop and take a swing at the wimpy [person]-boy. mostly overacted and sometimes underacted, [person] reeks of a low-budget, cast-with-friends production that has silly points too numerous to cover."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q03",
+        "retriever":"tfidf",
+        "question":"Why does the reviewer criticize the final installment of the Koyaanisqatsi trilogy?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"a thrilling set of two, we get the final installment.\" [IMDB_04844]; \"koyaanisqatsi and powaqqatsi are both beautiful films, but this final installment of the trilogy is a major let down.\" [IMDB_00448]; \"the [PERSON] trilogy is, without a doubt, one of the most brilliant films ever made.\" [IMDB_04821]; \"it keeps being exciting to the final showdown.\" [IMDB_03934]; \"that does not prevent me from enjoying [person]'s ambitious pioneering effort.\" [IMDB_04857].",
+        "cited_review_ids":[
+            "IMDB_04844",
+            "IMDB_00448",
+            "IMDB_04821",
+            "IMDB_03934",
+            "IMDB_04857"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_04844",
+                "review_text":"[person] (2007) review: after a thrilling set of two, we get the final installment. here's my take: the bourne ultimatum has it all. we have [person]) on the coattails of the ones who know everything. he has been running for too long. this time, it ends. the bourne ultimatum has a great plot, awesome writing, fantastic direction, suspense, and some of the best action of the summer. [person] delivers possibly his best performance to date. he has the conviction and swelling desire of the troubled assassin. there are some intelligent humor here and some fine suspense. the reactions to certain events will have you either laughing(in a good way) or cheering on. (or both) i heard a lot of intelligent laughter in the theater and lots of clapping. the audience was loving it. the bourne ultimatum delivers all in a nicely gift-wrapped package. all of the goods and then some. this is, in my opinion the best movie this summer. the last word: excellent conclusion. the best of the trilogy. this is how summer movie thrillers should be done. i love the [person] trilogy."
+            },
+            {
+                "review_id":"IMDB_00448",
+                "review_text":"koyaanisqatsi and powaqqatsi are both beautiful films, but this final installment of the trilogy is a major let down. they got too carried away with stock footage and photography, so little content. the executive producer puts his own image in the film... its just pretentious. maybe if they had more than $3 million to spend maybe it would have been something. i actually thought [person] directed it because it was so bad, but [person] the director of koyaanisqatsi and powaqqatsi directed this. i'll have to assume that they just didn't have the budget to make a decent film. you would think that [person] would have wanted to be a part of this film and help get more money together."
+            },
+            {
+                "review_id":"IMDB_04821",
+                "review_text":"the [person] trilogy is, without a doubt, one of the most brilliant films ever made. i was lucky enough to catch it, along with a q&a session with director [person], at the ny video festival a few years back and then bought a copy off of trent's website. this movie has to be seen to be believed! i sincerely recommend searching for trent's name on the web and then buying the film from his site. he's an incredibly nice guy to boot. don't get confused: the cameraman in the fictional sections of the beaver trilogy is not trent! after having seen the trilogy a few times, i do have to admit that i could probably do without the [person] version. it's like a try-out version for the crispin glover \"orkly kid\" section and is interesting more as a curiosity item if you're a [person] fan than it being a good video. [person] is pretty funny, though, and you can see the makings of a big star in this gritty b&w video. this is probably also one of [person] best roles and i would just love to see an updated documentary about the original [person]' [person]. once you see this film, you'll never get [person]'s nervous laughter out of your head ever again."
+            },
+            {
+                "review_id":"IMDB_03934",
+                "review_text":"this is definitely one of the most scary and spell-binding films ever made. you are stuck to the movie from the beginning to the very end. even though there are some plot holes, it keeps being exciting to the final showdown. besides \"8 mm\" and \"peeping tom\" this is one of the best films about \"snuff movies\", a taboo theme of our culture. if you like the scream trilogy, you will probably love that one."
+            },
+            {
+                "review_id":"IMDB_04857",
+                "review_text":"with the release of [person] famed \"lord of the rings\" trilogy, it is even easier to dismiss [person] 1978 animated lord of the rings film as inferior. i agree with the majority that [person]'s trilogy is the essential film adaptation of tolkien's work, but that does not prevent me from enjoying [person]'s ambitious pioneering effort. [person] has admitted that he received at least some inspiration from seeing [person]'s film and there are some clear similarities between their adaptations. the film's colorful picturesque backdrops are excellent and the score is memorable. i was for the most part satisfied by the drawings of the characters. the pairs of [person] and [person] and eowyn and [person] are mostly indistinguishable from each other visually, the [person] and [person] were unimpressive, but these points didn't bother me very much. however, the nazgul are aptly drawn and made sufficiently eerie. the only character representation i was bothered by was [person]'s; he was made to look unbecomingly silly. this film is novel for its animation techniques. in addition to hand-drawn characters, live actors are incorporated into the animation through rotoscoping. it is quite apparent which characters are hand-drawn and which are rotoscoped, but none the less i found that the film's style was a novelty. the use of rotoscoped live actors for the battle scenes was a good decision and helped these scenes turn out well. the voice acting was generally of high quality. particularly good was [person], who provided an authoritative voice for aragorn. aragorn isn't a favorite character of mine from the stories, but backed by [person] voice he was my favorite character in this adaptation. my other favorite was [person], whose voice is appropriately strong for gandalf. the only actor who seemed inappropriate was [person] as [person], whose voice acting was irritating and added to [person]'s unfortunately silly image. the only other bothersome part of the voice acting is the mispronunciation of character and place names. particularly strange was the decision to frequently have [person] referred to as \"aruman\". in producing this film, [person] expected to have the ability to produce two films. hence, this film contains about half the story, from the start of \"the fellowship of the ring\" to the end of the battle at helm's deep in \"the two towers\". the obvious implication of this is that the film's story is a highly condensed version of the story from the books. i enjoy the original stories and more thorough adaptations, but the liberties taken to compress the story didn't bother me, even the choice to leave [person] out of the story. enough of the key elements of the story were in this film to keep me engaged for the duration and there was even a novelty in being able to breeze through half the lord of the rings story in 132 minutes. the battle scenes were impressive and in particular the orc march to and battle at helm's deep were tremendous. ralph [person]'s version of \"the lord of the rings\" isn't perfect and no doubt a number of lord of the rings readers lament the cuts to the story. however, for me the drawbacks of this film were minor compared to the thrill of seeing an effective adaptation of half of a great trilogy. my only strong lament is that i am unable to see the second part of this \"first great tale\" of the lord of the rings since [person] was not given the budget to create a sequel."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q03",
+        "retriever":"word2vec",
+        "question":"Why does the reviewer criticize the final installment of the Koyaanisqatsi trilogy?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"this thing, directed by french sensation [person],is worst than all the turkeys that you may have seen.\" [IMDB_02483]; \"all he does is playing with this comparison at every moment of his film, [PERSON] by referencing to quotes.\" [IMDB_02585]; \"[person] is a movie no word can explain.\" [IMDB_02606].",
+        "cited_review_ids":[
+            "IMDB_02483",
+            "IMDB_02585",
+            "IMDB_02606"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02483",
+                "review_text":"this thing, directed by french sensation [person],is worst than all the turkeys that you may have seen. forget independence day, kazaam, the patriot, etc... you get the picture, this one's the pits. sebastien is a tv celebrity in france, (if you need an equivalent, let's say he's [person] with an i.q of 13), this is his first movie let's hope it's the last. i hope troma or someone would distribute this film in the states, so that you guys out there can excperience the french stench at it's worst. let's cut this short, this is the masterpiece of s**t."
+            },
+            {
+                "review_id":"IMDB_02585",
+                "review_text":"attention, spoiler! many people told me that «planet of the apes» was [person] worst movie and apart from that much weaker than the original film. so i decided not to see it. another friend of mine who hadn't seen the movie yet, advised me to watch it in spite of this because `a [person] is still a [person]'. i decided to do it, and i found that he was right. it's clear that a remake of such a famous film as `planet of the apes' is automatically influenced by commercial thinking. still, [person] managed his film to represent his weird playfulness just as well as `[person]' or `batman'. if you are already fond of burton-movies, it's hard not to like one of his films, even if it has some flaws: nerve-racking monkey squeals, over-dressed apes and a leading actor who could have been, without difficulties, replaced by anbody else. what the film gives us in the first place, is an answer to the question: what's the result when [person] is instructed to create a remake? first of all, [person] wouldn't be burton, if he wouldn't refuse to call it a remake from the start; it's a `re-imagining'. on the other hand, [person] knows that almost every viewer of his movie has seen the very first film version starring [person] (as human), and he knows that a remake doesn't exist without its model and that the two films will not stop being compared. so all he does is playing with this comparison at every moment of his film, [person] by referencing to quotes. concerning the story-line, burton does a brilliant job by answering open questions of the original first, and then driving the whole audience to despair by destroying this wonderful clarity and ending the movie with  and here is the spoiler  [person] coming back to earth and finding himself inside a world that seems to have been ruled by apes forever. now, this is the burtonesque answer to people's expectations they hold because of the astonishing, shocking ending of the first `planet of the apes'. an ending, even more unexpected, more astonishing and: completely confusing, because  and here i'm disagreeing with various `planet of the apes'-homepages and -platforms  it does not make any sense. there cannot be a meaning to it, or just a so complicated one that it becomes ineffective. [person] is playing his cruel games, he does it with a grin and he does it well. burton fans will sure like it, others may feel betrayed and complain about some sort of manierism. well, and i don't think producers will ever ask [person] to direct a remake again"
+            },
+            {
+                "review_id":"IMDB_02606",
+                "review_text":"[person] is a movie no word can explain. it was just as good i thought. it expands films. starting with a \"multiple\" beginning, and ending with a shocking, but clever ending, [person] is one of the best films of the year. don't miss this opportunity to see a great film. rent it on video or see it at a late midnight showing like i did. but just see it."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q04",
+        "retriever":"tfidf",
+        "question":"What historical omission does the reviewer criticize in the Civil War film?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"antebellum years and the civil war in particular.\" [IMDB_04211]; \"this movie was made only 48 years after the end of the civil war--most likely in anticipation of the 50th anniversary of the end of the war.\" [IMDB_04655]; \"24 episodes cover the war and what it was like in the countries involved in it.\" [IMDB_04889]; \"captain [person] ([person]) has been sent on a classified mission into cambodia during the vietnam war to assassinate colonel [person] ([person]) as he has gone completely insane and is no longer taking orders.\" [IMDB_02723]; \"u.s. wars in afghanistan and particularly iraq\" [IMDB_00717].",
+        "cited_review_ids":[
+            "IMDB_04211",
+            "IMDB_04655",
+            "IMDB_04889",
+            "IMDB_02723",
+            "IMDB_00717"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_04211",
+                "review_text":"i really enjoyed this film because i have a tremendous interest in american history... the antebellum years and the civil war in particular. i purchased it recently from a rack of previously-viewed videos on sale at the supermarket and i was very glad to add this one to my history video collection. though not of the caliber of civil war films such as \"glory\" or \"gettysburg,\" provides a lot of history on the pre-civil war brotherhood among cadets at west point. maybe it's the gray uniforms, the youth, or the military discipline, but i am fascinated by the story of the corps of cadets from around 1830 to the brink of the war. i imagine what it must have been like to sit in a classroom with other young men, learning how to make war, then later putting the lessons to use against your own classmates! actually, there were two classes graduated in 1861: one class in may, the other in june. the movie makes no real mention of this, except to mention [person], first graduate of the may class; and [person], last grad of the june class. the reason for the two classes was not so much about the war, but it was the result of switching back to a four-year course of study, after a few years of experimenting with a five-year course (i think the first class had attended five years, the other for four). as the movie portrays, cadets were like brothers and often had nicknames for each other... [person]\" or \"autie\" custer; alonzo \"lon\" cushing; [person] (for j.e.b. stuart, class of 1854), etc. i say this film is \"santa fe trail\" as it should have been because that 1940 film, while enjoyable, really fudges history. cadets from several different classes are all graduating together. [person] and [person] are portrayed as the best of friends and are side-by-side in stopping [person] 1859 insurrection at harper's ferry. in fact, [person] and [person] were never friends, but enemies during the war. they faced each other (for the first time, i think) at gettysburg in 1863 ([person] was at the [person]'s ferry [person], but [person] was still a cadet at the point when it took place). \"fanny\" custer plays a role in \"class of '61,\" though his classmate chums, [person] and [person] are fictional. i believe they are respectively based on partick [person] and [person], two people you can look up. anyway, i truly enjoy this film or any film which provides a window into mid-19th century america."
+            },
+            {
+                "review_id":"IMDB_04655",
+                "review_text":"this movie was made only 48 years after the end of the civil war--most likely in anticipation of the 50th anniversary of the end of the war. in the film there are recreations of battles and the people of the era that look rather impressive and realistic. it also provides a different and more balanced view than just its contemporary, birth of a nation--a patently absurd and racist film. because of this, this short film would be excellent for use in the classroom to discuss the war and tell the story of a very young man that runs away to enlist as a drummer. the boy makes good and is a hero, though the film ends rather melodramatically--a definite convention of the day. not a great film, but a decent plot, decent acting and little of the over-the-top acting you often saw in other films of the day. one annoying aspect of this film was the too frequent use of title cards to describe or set the stage for stuff that was really obvious. it got annoying from time to time."
+            },
+            {
+                "review_id":"IMDB_04889",
+                "review_text":"the world at war is one of the best documentaries about world war 2. the 24 episodes cover the war and what it was like in the countries involved in it. the first episode tells us how the [person] came to power, and how he was able to build up one of the strongest armies in the world. they also fucus on the military actions taken during the war, and the holocaust. one of the strongest and best documentaries ever made. all of you must watch this. perfection! 10\/10"
+            },
+            {
+                "review_id":"IMDB_02723",
+                "review_text":"captain [person] ([person]) has been sent on a classified mission into cambodia during the vietnam war to assassinate colonel [person] ([person]) as he has gone completely insane and is no longer taking orders. and since [person] is one of the most decorated men in the armed forces, it is hard for capt. willard to understand how col. [person] could go off the deep end as he has, killing without clearance and taking the war into his own hands. what possibly could have pushed this great man over the top? through [person]'s long journey through the jungle to find his target, he tries with some success to understand why. but what will he decide to do once he finds him? any movie that can start out with the doors' \"the end\" is a great movie in my book, especially if it can flow with the mood and imagery shown with the song. [person] does this perfectly. i can't think of anything better for it to be set to, the vietnam war and the insanity in the soliders' minds that it created. an is a dark and brutal story about a long journey through some of the hairiest jungle in vietnam, the ultimate destination of which is murder. through it's use of music and score alone, we are thrown into a dark world of mystery, violence, and insanity. a perfect example of how to set mood through music alone is this film right here. an overall great cast, with the exception of [person], of which [person] and [person] give us more than enough acting skills to spread around on our movie desire bread. i just don't like [person], ever since i found out he was cowboy curtis in peewee's playhouse my contempt and hatred for this man has increased ten fold. i realize the pettiness of this but i simply do not care. we need to sick [person] on him. brando is excellent as col. [person] and i can't think of any other actor that could have played the good man gone insane and hold such screen presence. [person] is also fun to watch as [person] and we can identify with his questioning of his mission and the war in general. my favorite character in the movie has to be [person] lt. colonel [person]. before this film i never pictured [person] as a wartime cowboy but honestly it's my favorite of his parts to date. he simply nailed his character, which is one of the best in the entire film, as the gung-ho air cavalry commander who loves to surf. maybe a little over the top but still brilliant. i also love the smell of napalm in the morning. the plot is a fairly simple one and it doesn't take too much brainpower to figure out what's going on. [person]'s mission is to kill [person], plain and simple. but it's the journey of the film that is really it's heart and also the dire situations of war itself. in the redux version we are forced to sit through the extended french plantation scene and the playboy bunny scene which really adds nothing to the film's entirety other than it makes it a longer journey. i don't feel they take away anything though, it's just a matter of if you want to watch a three and a half hour movie or the original. through this journey, the film points out the utter futility and irrelevance of the war to the americans and the massive effect it had on the soldiers who fought in it...in fact, that's the entire point. on top of that, the troops were not supported by the public and that could very well have helped cause a character like [person]' to go completely mad. a big war movie lover, this one is up there with platoon and the deer [person], all of them classics. i sometimes try to compare films of the same genre to one another but it has gotten me in trouble in the past in my reviews as i have had to go back on what i've said. all three have their own strengths and add their own twist to the vietnam war....so to really say one is better than the other is fairly pointless...even if after having most recently view an i think it's a tad better. in the end, [person] is a true classic in either version and worthy of the status it's been given. as a fellow reviewer has previously stated, an is one of the most ambitious films ever made."
+            },
+            {
+                "review_id":"IMDB_00717",
+                "review_text":"i'm sure that the folks who made this movie think they're doing something wonderfully politically correct, because they manage to criticize u.s. wars in afghanistan and particularly iraq by suggesting that the u.s. does war well, but doesn't clean up afterward, thus sowing the seeds for future trouble. furthermore, they do this without making islamists the enemy and without making republicans the enemy, since it's the republicans that are in office and are doing this supposedly great thing, bringing down the ussr by covertly supplying a war in afghanistan. but seriously now . . . do we really want a movie that repeatedly says \"let's go kill some russians!\" like that's the greatest thing a red-blooded american can do? and are we supposed to find this congressman adorable because he surrounds himself with women with big hair and revealing clothes? even his supposedly smart assistant, who is always dressed professionally, keeps looking at [person] like he's just the most wonderful, handsomest, greatest guy around. as if she's [person] to his [person]. [person] does a bang-up job in her role, but basically women are really demeaned in this movie, and it was really annoying."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q04",
+        "retriever":"word2vec",
+        "question":"What historical omission does the reviewer criticize in the Civil War film?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"24 episodes cover the war and what it was like in the countries involved in it.\" [IMDB_04889]; \"the united states clearly didn't win the war in vietnam.\" [IMDB_00807]; \"the easter empire is not a topic much discussed in american intellectual circles, the us did not merely mimic golden byzantiums public architecture, the us is much absorbed in the fated byzantine historical cycle and now has faced many of the crises involving certain people of a middle eastern extraction about whom it is said that there is a slight tendency for excessive exuberance on religious matters which humbled great byzantium.\" [IMDB_04039]; \"the finest example of world war ii documentary film making\" [IMDB_00061]; \"antebellum years and the civil war in particular.\" [IMDB_04211].",
+        "cited_review_ids":[
+            "IMDB_04889",
+            "IMDB_00807",
+            "IMDB_04039",
+            "IMDB_00061",
+            "IMDB_04211"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_04889",
+                "review_text":"the world at war is one of the best documentaries about world war 2. the 24 episodes cover the war and what it was like in the countries involved in it. the first episode tells us how the [person] came to power, and how he was able to build up one of the strongest armies in the world. they also fucus on the military actions taken during the war, and the holocaust. one of the strongest and best documentaries ever made. all of you must watch this. perfection! 10\/10"
+            },
+            {
+                "review_id":"IMDB_00807",
+                "review_text":"[person] \"rambo: first blood part ii\" is pure wish-fulfillment. the united states clearly didn't win the war in vietnam. they caused damage to this country beyond the imaginable and this movie continues the fairy story of the oh-so innocent soldiers. the only bad guys were the leaders of the nation, who made this war happen. the character of [person] is perfect to notice this. he is extremely patriotic, bemoans that us-americans didn't appreciate and celebrate the achievements of the single soldier, but has nothing but distrust for leading officers and politicians. like every film that defends the war (e.g. \"we were soldiers\") also this one avoids the need to give a comprehensible reason for the engagement in south asia. and for that matter also the reason for every single us-american soldier that was there. instead, [person] gets to take revenge for the wounds of a whole nation. it would have been better to work on how to deal with the memories, rather than suppressing them. \"do we get to win this time?\" yes, you do."
+            },
+            {
+                "review_id":"IMDB_04039",
+                "review_text":"though not a greek i have had a lifelong interest in the eastern empire. its fall in 1453 was the greatest loss to christianity in its entire history. yet while the easter empire is not a topic much discussed in american intellectual circles, the us did not merely mimic golden byzantiums public architecture, the us is much absorbed in the fated byzantine historical cycle and now has faced many of the crises involving certain people of a middle eastern extraction about whom it is said that there is a slight tendency for excessive exuberance on religious matters which humbled great byzantium. i wonder if the loss of the ability to speak plainly was the first sign post on the road to disaster. not recommended for americans who like political correctness."
+            },
+            {
+                "review_id":"IMDB_00061",
+                "review_text":"after all these years i still consider this series the finest example of world war ii documentary film making. the interviews with the many participants from all countries set this apart from any other project. it would be great to see a contemporary documentarian(ken [person] ?) take on this topic and try to gather information from veterans before they are all gone. with modern technology to improve old archival footage and lots of information that has been unearthed since 1974 when the world at war was produced, an updated version of this series would be welcome. the history channel has made some fine shows dealing with many aspects of wwii but an expansive series such as the world at war has not been successfully attempted since the original. if you are interested in this era don't miss this series. it is required viewing."
+            },
+            {
+                "review_id":"IMDB_04211",
+                "review_text":"i really enjoyed this film because i have a tremendous interest in american history... the antebellum years and the civil war in particular. i purchased it recently from a rack of previously-viewed videos on sale at the supermarket and i was very glad to add this one to my history video collection. though not of the caliber of civil war films such as \"glory\" or \"gettysburg,\" provides a lot of history on the pre-civil war brotherhood among cadets at west point. maybe it's the gray uniforms, the youth, or the military discipline, but i am fascinated by the story of the corps of cadets from around 1830 to the brink of the war. i imagine what it must have been like to sit in a classroom with other young men, learning how to make war, then later putting the lessons to use against your own classmates! actually, there were two classes graduated in 1861: one class in may, the other in june. the movie makes no real mention of this, except to mention [person], first graduate of the may class; and [person], last grad of the june class. the reason for the two classes was not so much about the war, but it was the result of switching back to a four-year course of study, after a few years of experimenting with a five-year course (i think the first class had attended five years, the other for four). as the movie portrays, cadets were like brothers and often had nicknames for each other... [person]\" or \"autie\" custer; alonzo \"lon\" cushing; [person] (for j.e.b. stuart, class of 1854), etc. i say this film is \"santa fe trail\" as it should have been because that 1940 film, while enjoyable, really fudges history. cadets from several different classes are all graduating together. [person] and [person] are portrayed as the best of friends and are side-by-side in stopping [person] 1859 insurrection at harper's ferry. in fact, [person] and [person] were never friends, but enemies during the war. they faced each other (for the first time, i think) at gettysburg in 1863 ([person] was at the [person]'s ferry [person], but [person] was still a cadet at the point when it took place). \"fanny\" custer plays a role in \"class of '61,\" though his classmate chums, [person] and [person] are fictional. i believe they are respectively based on partick [person] and [person], two people you can look up. anyway, i truly enjoy this film or any film which provides a window into mid-19th century america."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q05",
+        "retriever":"tfidf",
+        "question":"What creatures inhabit the alien planet visited by space marines?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"starship itself, the landing on the planet's alien surface, the descent via extensor stairs, the first view of the landscape, the approach of the rocket-sled, dr. [person]'s house seen from without and from within, the underground complex and its wonders, the setup of the weaponry, the battle with the monster, the final approach of the unseen destroyer,the escape from the doomed planet--all these\" [IMDB_00337].",
+        "cited_review_ids":[
+            "IMDB_00337"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_00337",
+                "review_text":"as did others in this forum, when \"fobidden planet\" was offered in 1956, i rushed to see it. this story is an interesting phenomenon i suggest because young, old, male, female, sci-fi experts and people who find such fare 'way out\" all can follow and enjoy this film's story and plot lines very well. this is the first movie set on a planet other than earth in the 20th century other than serials such as \"flash gordon\". [person] was vocally a bit weak for his role, at that time, but [person], [person], [person], [person], [person] and especially [person] all acquitted themselves very well. there are so many visual splendors in this one, it's hard to choose a favorite from the film's scenes. the approach to altair-4, the starship itself, the landing on the planet's alien surface, the descent via extensor stairs, the first view of the landscape, the approach of the rocket-sled, dr. [person]'s house seen from without and from within, the underground complex and its wonders, the setup of the weaponry, the battle with the monster, the final approach of the unseen destroyer,the escape from the doomed planet--all these scenes are etched into the viewer's mind because we discover them along with the participants. veteran [person] literate script was filmed intelligently by long-time director [person] with clarity and imagination. it is a shock to realize there's no music at all; the film is carried by the words, the actors and the mystery-revelation storyline. it can be watched again and again with pleasure--i have been doing so for nearly fifty years. until this famous and well-loved film was created, no film had tried to imagine a world beyond earth; and for decades afterward, ships kept crashing back on the planet--as if the writers' imaginations were failing and causing the crashes. still the best, many say. that says something negative about this nation's so-called intellectual leaders' imaginations--and something very positive indeed i suggest about those who made this gem."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q05",
+        "retriever":"word2vec",
+        "question":"What creatures inhabit the alien planet visited by space marines?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"earth and anything on its surface is rotating at roughly a thousand miles per hour, including any rocket departing to space, in an eastward direction ( the same as the rotation of the planet ).\" [IMDB_02266].",
+        "cited_review_ids":[
+            "IMDB_02266"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02266",
+                "review_text":"i like this movie and have watched my copy twice since acquiring it a few weeks ago. but you have to view it in the right context. i haven't checked on the dates, but i bet this movie came out after and certainly around the same time as the collier and walt disney popularisations of the vision of spaceflight being promoted by w.von braun. this is reflected in the attempt to seem factually correct and scientific. however, whilst certain ideas are put across ( step boosters, for example ) roughly correctly, other things are hilariously wrong. for example, we are told that a rocket ascends to an altitude and then turns ninety degrees to enter space...like reaching the top of a flight of stairs and turning onto the landing! then we are told that by turning in the direction of the earths rotation the total velocity of the ship is increased accordingly. this is an hilarious misunderstanding of what really happens. most space launch centres are located as near the equator as possible where the earth and anything on its surface is rotating at roughly a thousand miles per hour, including any rocket departing to space, in an eastward direction ( the same as the rotation of the planet ). of course, if the ship turned to travel westwards once in space, its speed in relation to the surface of the earth would be greater, but it would add nothing to the actual velocity of the vehicle. decsribed in this movie as \"air speed\"! similarly, we are told that the travellers only feel free-fall, or \"weightlessness\" when they reach some thousands of miles from the earth, outside of the planets gravitational field. again, comically incorrect. most crewed spacecraft travel no higher than a couple of hundred miles up, but as long as they ( and, their contents, including crew ) are travelling at an adequate velocity that their momentum in an outward direction balances the pull of gravity inwards, they will orbit in free-fall. of course, travel far enough from earth and even a slow object will coast outside the earths gravity well, but in order to leave earth orbit, outwards ( towards the [person] for example ) requires the attainment of \"escape velocity\", around twenty one thousand miles per hour. so the vehicle will have already attained \"orbital velocity\" ( and \"weightlessness\" ) by definition. but the movie has vastly more hilarious stuff than this. someone decided it would be more fun if they missed the moon due to a technical problem, fell asleep for a few days and then woke up to find they had accidentally gone to mars! the captain then ruminates to the effect that this must have been divine intervention! at which point, any pretence to being scientific is torn into little pieces like confetti and thrown upon the wind amid the merry dance of an increasingly barmy plot. the strength of a film like this in fact is in illustrating \"how far we've come\". not least in attitudes to women. the patronising drivel heaped upon the female crew-member is both hilarious and also shocking.to think that such attitudes were so recently \"normal\". as i said at the start, i find this film very entertaining, as a late night, lights out romp through the romance of travel in outer space, from the perspective of the days before it had actually happened. an antidote to the cold routine of spaceflight as it has now become in the twenty first century. i won't reveal the ending. it is both brave and shocking for a movie of this vintage and character."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q06",
+        "retriever":"tfidf",
+        "question":"How does the reviewer describe Fiona's performance?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"the best performance is given by the rock and it's nice to see him in a different type of role.\" [IMDB_00868]; \"as if she's playing the part via [person] [person] oeuvre.\" [IMDB_00539].",
+        "cited_review_ids":[
+            "IMDB_00868",
+            "IMDB_00539"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_00868",
+                "review_text":"[person] reprises his role as [person], hollywood gangster, who now turns his eye to the music business. using his \"negotiation skills,\" he tries to run an independent record label with the wife of a murdered friend, played by [person], and try to get his young singer ([person]) a hit record. before i saw this sequel, i had heard that it was a terrible film. however, be cool is still an enjoyable comedy even if it's not as good as the original. the movie focuses on the music industry this time around instead of the movie industry. the music business is portrayed very poorly in the movie and they use a bunch of lame stereotypes. i can't tell if this was the intention or not since get shorty did a nice job of spoofing the movie industry. the same can't be said for the sequel and the attempts just come as lazy. an impressive cast is what saves the movie from sinking. the best performance is given by the rock and it's nice to see him in a different type of role. [person] also gives a funny performance though he started to get annoying before the end. surprisingly, [person] gives an average performance and i was expecting more from her. [person] returns as chili and he does an okay job. his performance is kind of dull though. christina milian gives a horrible performance and she's also not that good of a singer. cedric the entertainer gives a good performance though he isn't in the film for very long. there are also a bunch of cameos including [person] and [person] \/> f. [person] directs and he does a poor job. he just doesn't handle the film very well and the movie is kind of a mess. there was also a ton of product placement and it got annoying after awhile. also at 118 minutes, the film is too long and there are a lot of slow spots. the film needed to be edited badly and it clearly wasn't. fortunately for the film, the actors are able to rise above the weak direction and script and they deliver some funny scenes. sometimes, the film tried too hard while other times it was actually pretty funny. compared to the original, the sequel doesn't measure up well. however, be cool is a fairly harmless and forgettable comedy. in the end, be cool is worth a rental and that's it. rating 6\/10"
+            },
+            {
+                "review_id":"IMDB_00539",
+                "review_text":"yikes. this is pretty bad. the play isn't great to begin with, and the decision to transfer it to film does it no favours - especially as peploe doesn't decide how she wants to treat the material's theatrical origins (we get occasional glances of an observing theatre audience etc.) and has decided to go with a jumpy editing style that is intended to keep reminding you that you're watching a film, whereas in fact it only serves to remind you that you are watching a very poor film by a director who is overwhelmed by her material. [person] central performance is breath-takingly poor: stage-y and plummy, it's as if she's playing the part via [person] [person] oeuvre. only [person] delivers a performance of note - and it may be that her theatrical pedigree means that she is best able to handle the material - but it's hard to watch a film for one performance alone, even if that performance is as light, truthful and entire as shaw's. [person] turns in an average and disengaged turn, and [person] daughter, [person] plays her supporting role as just that. sadly, none of [person]'s magic has rubbed off on his wife if this film is to be the evidence."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q06",
+        "retriever":"word2vec",
+        "question":"How does the reviewer describe Fiona's performance?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"the innocence of newcomer aileen quinn, and expert directing from seasoned [person] (father of actress [person] what made this film so charming.\" [IMDB_00377]; \"it's worth watching once though unlike most of [person]'s movies, it doesn't have a good repeat value.\" [IMDB_04241].",
+        "cited_review_ids":[
+            "IMDB_00377",
+            "IMDB_04241"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_00377",
+                "review_text":"unfortunately there was not a 0 for a rating or else i would've chosen it. this movie lacks the star power that the original movie had in such abundance. [person], [person], [person], [person], [person], the innocence of newcomer aileen quinn, and expert directing from seasoned [person] (father of actress [person] what made this film so charming. even the 1999 remake with [person], [person], [person], and [person] had more to offer than this sorry excuse for a sequel. before she did this movie all [person] was known for was her role as little [person] on the prime time show [person]. she had a few bit parts in movies but i don't know who thought she had talent enough to carry a movie on her own. and adding [person] as [person], ridiculous! they couldn't get good enough actors to play the major roles like daddy warbucks, [person], and [person] but they will sign [person] to play some british lady? it doesn't surprise me that this movie was as bad as it was. the critics were right to have not agreed with this movie, even if it was only made for tv, it was a poor sequel to an otherwise lovable movie."
+            },
+            {
+                "review_id":"IMDB_04241",
+                "review_text":"[person] and [person] ([person], [person]) wind up on the unemployment line when the corporation [person] works for is caught in a corruption scandal, and after desperately and unsuccessfully trying to find jobs, the duo turns to crime in order to get them out of poverty. i've always been a fan of [person]. it's been awhile since he has made a straight up comedy. the last one was bruce almighty which was pretty good. he has proved that he can do serious dramas but comedy is his real element. fun with [person] and [person] proves that he still has it. even though the film was funny, it was still kind of disappointing. it wasn't as funny as i thought it would be. it's worth watching once though unlike most of [person]'s movies, it doesn't have a good repeat value. part of the problem is the script. i was surprised the script was weak since this is the same guy that made the forty year old virgin. some of the jokes just fall flat and other times they seem to be trying too hard. if [person] wasn't in it, than the film would have been a lot worse. next to [person] is [person]. she's an okay actress but she just isn't very funny. she doesn't match up well with [person] and she seemed to be phoning in her performance. they should have gone with someone else. the supporting cast includes [person], [person] and [person]. the latter plays [person] and he actually gives a decent performance. he wasn't as annoying as most child stars are. [person] was okay and [person] tried too hard to be funny. to be honest, i'm a little bias here. the film altogether was pretty average but i liked it more because of [person] performance. fans of [person] should enjoy it but that's about it. in the end, fun with [person] and [person] is a fun way to spend 90 minutes but its not very memorable. rating 6\/10"
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q07",
+        "retriever":"tfidf",
+        "question":"Why does the reviewer dislike the casting of the older male character?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"the sympathy of the character racked and ruined by the cruelties of that order, of necessity trapped in the enclosed world of the theatre; and the knowledge we have of how much of it all would be swept away after the war makes this film all the more poignant, for all its flaws.\" [IMDB_02297]; \"it has some events that seem forced and unlikely, like when [person] (crudup once again as the 'lost, vacant, and kind of dull' male) and [person] find a map of the us in kind of an unbelievable place.\" [IMDB_03523]; \"the film does not build the characters, or the rapport between them, enough to make sure that their relationship makes sense.\" [IMDB_01402].",
+        "cited_review_ids":[
+            "IMDB_02297",
+            "IMDB_03523",
+            "IMDB_01402"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02297",
+                "review_text":"what is worth mentioning that is omitted in the other reviews i have read here, is the subtext of how the law shaped the lives and behaviour of gays in the era portrayed in the film. while [person]'s character is evidently gay, he is not the only one: the often talked about mr. [person] is the other, and the reason that he is never seen, the reason alluded to that he has disappeared seems to be that he has been detained by the police for homosexual activity - a criminal offense in england at the time. we can read under the surface that this recent event has unsettled [person], [person]'s character: and we can also see in a passing remark by oxenby, the [person] character, the quick renunciation of any connection to such a person when the law is involved: the fear of association affects many of the characters, and is part of the portrait the film paints of a time and the people who inhabit it. the abandonment of [person] at the end by sir has been anticipated all the way through, if this subtext is included: it also makes sense of both the otherwise inexplicable omission of his [person] from the list of those he gives thanks to. the flamboyance combined with the fear of exposure produces the combination of yearning and fear that [person] has to 'step into the footlights', as he does when he makes the announcement about the imminent air raids, a scene that would otherwise be gratuitous, but that is both a symbolic and literal depiction of the man's inner torment. so while the drama is of the decline of [person]'s sir, a great deal of the tragedy of the film and play comes from the 'fatal flaw' of [person]'s gayness, and makes this a film about him, as the title suggests. the art direction, pacing and cinematic style of this film seem to come from another time, more distant than the eighties and, in some ways, even than the second world war. the implicit portrait of a society still clinging to an older moral order, and the sympathy of the character racked and ruined by the cruelties of that order, of necessity trapped in the enclosed world of the theatre; and the knowledge we have of how much of it all would be swept away after the war makes this film all the more poignant, for all its flaws."
+            },
+            {
+                "review_id":"IMDB_03523",
+                "review_text":"the reviewer in variety said this was \"overwritten and overlong\", and i kind of agree with it. it has some events that seem forced and unlikely, like when [person] (crudup once again as the 'lost, vacant, and kind of dull' male) and [person] find a map of the us in kind of an unbelievable place. the story is one of those 1970's \"guy must find meaning in his life\" stories, and i found myself imagining [person] in his prime playing the role of cal. the whole \"hitting the road to find meaning in life\" theme is still kind of interesting though. does it all really lead back to family? i wasn't so sure. the acting is okay, i particularly liked [person] and [person], who unfortunately only have supporting roles. i'd give it a 'five'."
+            },
+            {
+                "review_id":"IMDB_01402",
+                "review_text":"[person] sleuth didn't need a remake. it's a thoroughly well made film that stands up well to this day. however, given that the modern day remake machine is currently in full swing; i really can't say i'm surprised to see the film updated for modern audience. the plot remains identical to the original film and at its core we have the story of a young man, [person], who goes off to see an older man, [person], to discuss a divorce as the younger man is having an affair with the older man's wife. from there, a game of cat and mouse ensues. its clear right from the outset that director [person] wanted to add a different touch to this film and he does so by way of the central location, which has been changed from the charming games-ridden country house of the original to a technical marvel kitted out with layers of security equipment. i'm glad that the director chose to make this change as nobody wants to see a remake that directly copies of the original; plus there's the fact that the location is well used and always nice to look at. unfortunately, however, the positive elements of sleuth 2007 end there. the original film was over two hours long, while this remake is only just a shade over eighty minutes. naturally, therefore, that means that this version has less about it; and unfortunately it's the characters that suffer. the plot is also rushed and we get into the first twist in the tale far too quickly and before we are given any chance to actually understand why and how these events can be taking place. the film does not build the characters, or the rapport between them, enough to make sure that their relationship makes sense. one major thing that has been changed about the older character is his obsession; in the original he was obsessed with games which turned out to be very important once the twists come into play. here he has some kind of security fetish that doesn't really mean anything by the end. [person] handling of the film allows for a classy score but the class ends there. the original thrived on it, but this film is happy merely to soil itself with expletives on numerous, and mostly unwarranted, occasions; which cheapen the whole thing. the final twist in the tale is completely different to how it was in the original and ensures that the film boils down to a really hideous conclusion. after spending two hours with the original i understood, respected and liked both characters presented in the film - after eighty minutes of this, i hated them both. i do have some respect for branagh for not merely rolling out a carbon copy of the original film; but this is not a good adaptation of the great [person] play."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q07",
+        "retriever":"word2vec",
+        "question":"Why does the reviewer dislike the casting of the older male character?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"The lack of real emotion from most of the characters is very disturbing.\" [IMDB_01552]; \"[PERSON]'s wig does not look good.\" [IMDB_02248]; \"[person] and the rest of the supporting cast seem to play off each other's roles perfectly and even [person] rather small role will keep you laughing.\" [IMDB_03449].",
+        "cited_review_ids":[
+            "IMDB_01552",
+            "IMDB_02248",
+            "IMDB_03449"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_01552",
+                "review_text":"i have seen this movie a number of times and find it very compelling and sad. the lack of real emotion from most of the characters is very disturbing. they seem empty, hopeless. the story is based on a real event. a teenage girl is murdered by her boyfriend for no obvious reason - apparently he just felt like it. then he boasts about it to his friends and as they don't believe him he takes them to view the body - a number of times. no one reports the murder. there are two strong leads - keanu reeves and [person] character is seriously annoying. keanu's character [person] appears to be the only one who has a sense of right and wrong. this is keanu at his best - a flawless performance and very believable - anyone who thinks this man can't act should watch this movie. [person]'s little brother is almost the most disturbing character in the movie. only twelve and no compassion or love factor in his life. it is very sad to think there are kids out there like this. it really makes you grateful for what you have. 9\/10."
+            },
+            {
+                "review_id":"IMDB_02248",
+                "review_text":"annie's wig does not look good. she is not cute and pretty enough to play [person]. annie sticks out in the movie, as her outfits look like halloween costumes. terrible acting and terrible plots. this movie is such a change from the 1982 version. i think that a younger and smaller girl should have had the lead role. [person] portrays a very boyish [person]. not appealing at all. at least the casting director got it right with daddy warbucks. ms. [person] was also miscast. [person] played molly alright. \"warning\" this movie might insult your iq so you might just want to only show it to very young children. 8 and younger. some of the plots are too fictional and could hardly take place in the real world."
+            },
+            {
+                "review_id":"IMDB_03449",
+                "review_text":"i got to say that [person] is the sexiest woman on the planet. this movie was uber cute and i mean uber cute. it had all the \"sex\" content that most [person] comedies have but with something a lil extra, chemistry. uma and [person] both have this awkrawrd but believable chemistry that seem to transcend in each scene . both seem to create this odd, twisted and interesting relationship with powerful \"sexual\" tension that you laugh until you can't feel your face anymore. [person] and the rest of the supporting cast seem to play off each other's roles perfectly and even [person] rather small role will keep you laughing. though these kind of comedies aren't for everybody, but i have to say i went with a person that doesn't usually enjoy these films and he was laughing like crazy. this movie is certainly not for everyone. especially younger children since some moments are little too...well lets say adult for younger viewers. all in all i was pleasantly surprised by this movie, tough the ending i found was a little weak compared to the rest of the film. (3 1\/2* out of 5*)"
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q08",
+        "retriever":"tfidf",
+        "question":"What criticism does the reviewer make about the evil neighbor in Cat in the Hat?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"i liked about the characters is the true and nicely mixed personalities: shadow (the oldest, a golden retriever) he's the wise one, filled with the wisdom and mindset of any dog, chance (the american bulldog puppy) is basically a puppy with a witty side, the comical character; and sassy (the hymilayan cat) she's the real cat who shows what a real cat will\" [IMDB_01450]; \"the film really wants to make its case that [person] was evil but does anyone need a movie to convince them that [person] was evil?\" [IMDB_00714]; \"it's dreadful, but ... cat [person] fans are given the opportunity to see the woman who inspired the lovely song \"lady d'arbanville\" on his album \"[person]\", before cat turned into a fatwa-supporting religious zealot.\" [IMDB_02019]; \"cliche \"evil adviser\".\" [IMDB_04381].",
+        "cited_review_ids":[
+            "IMDB_01450",
+            "IMDB_00714",
+            "IMDB_02019",
+            "IMDB_04381"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_01450",
+                "review_text":"i watch this movie all the time. i've watched it with family ages 3 to 87, and everyone in between; they all loved it. it really shows the true scenes a dog has, and the love and loyalty you get from a pet. just beautiful. it's great for thoes who love comedy movies, the tear-jerker movies, or even just pets. the music is wonderful, the animals spectacular, the scenes truly thought out, and the characters perfect. what i liked about the characters is the true and nicely mixed personalities: shadow (the oldest, a golden retriever) he's the wise one, filled with the wisdom and mindset of any dog, chance (the american bulldog puppy) is basically a puppy with a witty side, the comical character; and sassy (the hymilayan cat) she's the real cat who shows what a real cat will do for their owner, the real girly one."
+            },
+            {
+                "review_id":"IMDB_00714",
+                "review_text":"simply put, this is a simplistic and one dimensional film. the title, the rise to evil, should tell you that this isn't going to attempt to be anything deep or do much with [person]'s character. rather, from the first minutes of the movie where we see baby [person] looking evil with evil music playing the background, we are given a view of [person] that presents his as a cartoony supervillian, seemingly ripped right out of a saturday morning tv show. the film really wants to make its case that [person] was evil but does anyone need a movie to convince them that [person] was evil? ultimately, making him such a one-dimensionally evil character is both boring and confusing (one must ask how the inept, phsycotic character in the film cold ever persuade a nation to follow him or be named time's man of the year). this film had a great opportunity to take a figure who has committed some of the most horrible acts in the 20th century, and try to delve into his mind. instead, it basically just says, \"hey! [person] was evil! just thought you might like to know...\" over and over again. the great irony is that the film still was attacked for presenting too sympathetic a view of the character. give me a break."
+            },
+            {
+                "review_id":"IMDB_02019",
+                "review_text":"it's dreadful, but ... cat [person] fans are given the opportunity to see the woman who inspired the lovely song \"lady d'arbanville\" on his album \"[person]\", before cat turned into a fatwa-supporting religious zealot."
+            },
+            {
+                "review_id":"IMDB_04381",
+                "review_text":"wizards of the lost kingdom is a movie about a young prince ([person]) who is banished from his kingdom due to his father (the king) being killed by the cliche \"evil adviser\". this movie's about [person]'s adventures. the special effects, plot, acting, and generally everything about this movie is bad. however, it's so bad that it's funny. you will keep watching this movie simply because it's so bad it's funny, and, like the other reviewer of the movie said, it's so bad it's good."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q08",
+        "retriever":"word2vec",
+        "question":"What criticism does the reviewer make about the evil neighbor in Cat in the Hat?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"just because a disease is communicable does not make it either deliberate or negligent - or evil - it just is.\" [IMDB_00709]; \"one of the subplots is the evil magazine owner, played by [person], [person] is his name.\" [IMDB_03616]; \"[person], jr. is an excellent and captivating actor, but to have him take the role of a \"president\" and then have him act like he's [person], running around carrying a gun and entering a warehouse to uncover a plot to kill christians, and then being able to [person] the supposedly high security facility to live another day, does not do him justice\" [IMDB_02509]; \"does porter associate the sprinkler with the death of his family?\" [IMDB_03744]; \"does it seem weird that out of all the wishes of the children in the world, neweyes grants the wish of bringing [person] to modern times?\" [IMDB_00288].",
+        "cited_review_ids":[
+            "IMDB_00709",
+            "IMDB_03616",
+            "IMDB_02509",
+            "IMDB_03744",
+            "IMDB_00288"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_00709",
+                "review_text":"hmm i agree with the reviewer who said that \"strange people with generous tastes have been reviewing this film\". i thought the film was intriguing enough to watch it. i think that was primarily because of marsden and speedman - not the plot. the bottom line is that this film is mildly psychologically tantalizing on the one hand and profoundly homophobic on the other. thumbs up on the former and triple thumbs down on the latter. i'm not sure if the film is intended to promote dialogue or to spread fear and propaganda. i thought the acting was mediocre. a lot of conversation that was about 90 degrees askew of reality. i kept wanting to derive some meaning from the plot, but it's ultimately just a conversation with a mad man (speedman). i feel mildly sorry for him (speedman) because of his loss, but not really. his loss is no greater and certainly is less than losses suffered every day around the world by more significant causes. does the film expose naiveté about hiv\/aids? yes: that of the intended audience. is hiv a dark, mysterious, evil killer? what about it's victims? the answer to both questions is no. neither hiv nor its victims have any more or less malevolent intent than lupus, multiple sclerosis, tb, hepatitis, cancer, or their victims, for god's sake. just because a disease is communicable does not make it either deliberate or negligent - or evil - it just is. does this excuse ignorance or fool-hardy risk taking? - no. should all people practice safe sex? - yes. will safe sex save the world? - no. is safe sex realistic in all instances of love and lust between passionate and emotional human beings?  of course not. what kind of a world would we live in if everyone followed the rules, no one ever took risks, and sex was never spontaneous and passionate??? am i ignoring that the film deals specifically with gay sex?  yes. hiv is spread by sharing blood or bodily fluids between infected and non-infected individuals. sex is not necessary for transmission, gay or otherwise. i'm always disturbed by willful violence of one person upon another. i actually thought the film did do a good job of portraying the absurdity of [person]'s violent abduction, captivity, and intent towards [person], and this kind of insane violence does occur every day. stream of consciousness notes from the film: [person] is crazy. why doesn't [person] ask \"why\" do you feel this way, rather than \"what are you doing\"? implication: men who have sex with men get \"aids\" implication: hiv = aids where was [person]'s responsibility in the sex act? why was it [person]'s responsibility to use the condom? \"maybe you slipped it off before you stuck it in \" what are we talking about here? was one of the parties unconscious? \"maybe she didn't want to hear the truth\" are you kidding me \"she's up in heaven and so unbelievably hurt about what she now knows about me\" right is [person]'s life over if he has hiv? certainly not! is this why the whole world is so homophobic???? they think gay men are the cause of hiv, that they will give it to the rest of the world, and we will all die are you kidding me??? are people really stupid enough to think that homosexuality is the cause... is the problem??? do we feel that way about the victims of tuberculosis? of malaria? i can see that [person] is hurt because of his wife's death, and he blames it on aids, but seriously who's at fault here? the victim or the virus? are illnesses really the responsibility of the ill? (presuming they did not seek and did not seek to spread the disease). sure, safe sex is essential to a safe life, but so is not-driving, not-flying, not-leaving the house, not-living. do we really want to blame the disease on the victims? would safe sex between [person] and [person] have prevented [person]'s wife's ultimate demise? perhaps, but not [person]'s sole responsibility. tom is crazy. did i mention that. tom to [person]: \"maybe you get what you deserve\" come on! 24 days: violent, naïve, and homophobic. am i overreacting? perhaps. but i think this film points a judging finger at gay men for their reckless and malevolent intent towards a \"straight world\" by practicing unsafe sex, when the rate of homosexuals practicing safe sex is proportionately equivalent or better than that of heterosexuals. we all need to wake up and get serious about hiv\/aids. hiv is killing hundreds of thousands of straight [person] every year."
+            },
+            {
+                "review_id":"IMDB_03616",
+                "review_text":"this movie just happened to be on hbo yesterday so i watched it. this was a mistake. i guess i got sucked in and kept watching although it was a lot like a train wreck, terrible, horrible, but somehow you just can't look away. shaudenfraud i guess! ; ). this is the story of a photoshoot for models on some island in the caribbean. one by one they are all murdered. one drinks cleaning fluid, one gets blown up on a waverunner, one goes over a cliff...so these are not accidents, but for some inane reason the police are never called and no one thinks that perhaps they should \"wrap\" the shoot and go home, not just in respect for the dead, but perhaps out of fear for their own lives. no. they just continue with their shoot because that is what's most important. forget about the dead models, we have a magazine to produce! one of the subplots is the evil magazine owner, played by [person], [person] is his name. he is the most obvious suspect and every time a model gets killed he twirls his mustache and says \"well, i can't say this won't be good for sales\", mooo hoo hoo hoo ha ha ha ha\". so absurd. another subplot is when it's revealed that [person] is one of the models baby dady, only when he learned of the baby he tried to convince the girl to abort. she didn't, but always resented him for even suggesting this. they try to give you false clues and point toward some guy named [person], seemingly because he's the only one with an accent and \"looks creepy\". at the very end (sorry to spoil, but this movie came out years ago so if you haven't seen it by now...) one of the women was found face down dead in the pool. this was the last straw!!!! [person], forget her characters name comes at [person] with a gun, they struggle, the gun fires and now she's dead too!!! while she's laying on the floor his business associate tells him that with all this bad press the magazine will be worthless and it's all his fault. he gets him to sign over the magazine to him. once he does voila! all the dead models come back to life and you find the entire thing was an elaborate ruse to get back at rex. oy! what a ridiculous movie. as someone else said; if you want to see something like this april fools day is far better!"
+            },
+            {
+                "review_id":"IMDB_02509",
+                "review_text":"[person], jr. is an excellent and captivating actor, but to have him take the role of a \"president\" and then have him act like he's [person], running around carrying a gun and entering a warehouse to uncover a plot to kill christians, and then being able to [person] the supposedly high security facility to live another day, does not do him justice - this movie has so many unresolved issues i will attempt to list just a few: 1 - what was the purpose of \"stockpiling\" a [person] if no one is vaccinated? - for example, the preacher could have been vaccinated if the \"tribulation force\" already had [person] on hand - later, buck [person]' wife goes to be with the sick preacher and she herself becomes sick; so, was the virus, therefore, [person]? - if it was [person], then why did [person] and his wife go into the church without proper protection? - why didn't they become sick too? - and when [person] drank the wine and was \"cured\", how did she suddenly know the wine was the \"antidote\"? - was it california wine, ordinary red table wine? - could red grape juice been adequate - and,if the preacher had received \"communion\" at least every time he preached, maybe he would have had anti-dote flowing through his body already? - buck and chloe got a \"heavy\" box of vaccine that was never used - what mysterious message should we see in that? 2 - the presentation of \"evil\" forces who are working with the anti-christ [person] to destroy the world, as being russian, chinese, etc., is really a relic of the 1950's and the early [person] era, and shows an ignorance of modern society and of humanity - are we to believe that russians and chinese are perpetually trying to destroy this planet? - and for what purpose, mere destruction? - this was such a narrow-minded view of this world and was so cliché as to be laughable 3 - the main purpose of this movie was the scene near the very end where [person] and [person], jr. are proselytizing the non-believers in the audience (by showing [person] proselytizing [person]) - it was a movie with no meaningful storyline, too many disconnects with reality, and a completely inappropriate plot for a great actor i, therefore, rank this as a 1, since zero is not available"
+            },
+            {
+                "review_id":"IMDB_03744",
+                "review_text":"this is a movie that will leave you thinking, is he or isn't he? while many people have complained about the ambiguous ending, it gives room for the audience to think and interpret it from the signs. this is my interpretation and theory, and i believe it is very sound. first, here is the plot. one day, [person] ([person]) suddenly appears in the midst of a busy train station. after attempting to help a woman from muggers, he is arrested and sent to bellevue, and later transferred to dr. [person]'s ([person]) hospital. [person] freely talks about how he came from the planet k-pax and is here to do a report on earth. naturally, he is classified as a looney and is locked up in a low security level ward. he befriends the other patients and quickly convinces them of his story. in fact, he tells them he can take one person back with him. soon dr. [person] is beginning to question [person]'s insanity and as the plot progresses, it is harder and harder to prove [person] wrong. in the end, dr. [person] learns that [person] is [person], a smart man who worked in a slaughter house in new mexico, when his wife and daughter were murdered. [person] claims that he plans to leave for k-pax at a precise time on the fifth anniversary of the murders. the time comes and goes, and [person] finds [person] or [person] in a catatonic state. one of the patients is missing and is never found again. on to my theory: [person] is not crazy. [person] is from the planet k-pax. [person] is a friend of [person]'s. on one of [person]'s previous visits to earth, [person] was a child, learning about the constellations from his father. [person] and [person] became best friends. after the death of his family, and [person] slaying the murderer, [person] decides to commit suicide. [person] is on k-pax at the time, but he rushes back (in multiples of light speed) to stop [person]. so [person] takes over the thinking of [person], taking over his body so to speak. awhile later, [person] (still inhabiting [person]'s body) comes to new york and is locked up. when he leaves for k-pax on july 27, he takes bess with him, but he must leave [person]'s body behind. hence, we now have the catatonic robert. explanations or clues: prot's knowledge of the planets around libra: as [person] says, any child knows about their own system. only a few people on earth had an inkling about the system, and [person] added to their knowledge. [person], while smart and knows his constellations, was no astro-physicist. dr powell feels chosen by prot: it's true. [person] could've left the institute at any time, but chose not too. [person]'s last words to dr. [person] are, \"now that you've found [person]. take care of him.\" [person] was probably staying there to ensure a place for [person] when he left. super-human abilities: it was a proven fact that [person] had a significantly higher sensitivity to sunlight and could even see uv rays. [person] provides his usual k-pax reason, but there was no [person] reason given. it was also mentioned that [person] was given extremely high doses of medicine with no effect. helping the patients: throughout the movie, you see [person] helping the other patients (or the patients discussing [person]'s suggestions) to a better sane world. while the psychologist balk at [person]'s help, dr. [person] talks at the end of the movie about the new lives the patients are leading. the sprinkler scene: the sprinkler is associated with [person]'s home in new mexico (which is ironically where [person] is). does porter associate the sprinkler with the death of his family? is her trying to protect [person]'s daughter from that horrible fate? i have a different point of view. it is assumed that [person] had committed suicide in a river. indeed, [person] (under hypnosis) is greatly concerned about [person]. i believe that [person] associates the danger with the water, not the sprinkler. he is trying to protect the girl from watery death, like he did robert. hypnosis: dr. [person] feels that under hypnosis he can uncover [person]'s true identity, but while [person] gives plenty of information, he never gives up his [person] persona and claimed homeland of k-pax. the security camera: why would the camera just give out for no apparent reason? mysterious disappearances: first, [person] disappeared for a few days to his trip up north. [person], the patients are not at all alarmed. indeed, they try to reassure the doctor. sometimes i think they understand better than the staff. naturally, the most telling disappearance is of bess, the winner of the essay contest. not only does she disappear at the approximate same time, but the only remaining clue is her winning essay. this is only my humble theory. you can conclude what you want. you can take dr. [person]'s theory, that [person] was merely a persona taken up by [person] to mentally defend himself from reality, but that would be giving up too many plot holes."
+            },
+            {
+                "review_id":"IMDB_00288",
+                "review_text":"we have reached the ceiling of implausibility with this movie. basically, [person] come aboard this ship piloted by some weird old fart named [person] i needed after i watched this movie). apparently, neweyes hears the wishes of children everywhere and decides that he should grant the wish of children that [person] be brought into modern times to be seen by everybody for shameless exploitation. the dinosaurs eat this stuff that makes them smarter(too bad the screenwriters didn't have it). by the way, does it seem weird that out of all the wishes of the children in the world, neweyes grants the wish of bringing [person] to modern times? why not grant the wishes of kids to stop famine? disease? war? i mean come on! doesn't neweyes have anything better to do with all this power he has??? finally, when the [person] get to modern times they start singing, dancing and wrecking havoc(basically the kind of thing you might see on a bad lsd trip, i mean where else could you see a t-rex playing golf and jumping on a balloon of [person]-man?). they end up in the circus and neweyes brother [person](???) makes the kids that have befriended the dinosaurs sign a blank contract. why? why would kids sign a blank contract??? [person] says that if the dinosaurs take some...\"brain-drain\" that he will let the children go. the dinosaurs instead of tearing apart the evil [person] limb from limb, give in and agree to his terms. what?! this is stupid! they could have just menaced him, made him drop the contract, eaten it then walked off with the kids. i think the filmmakers were trying to show that violence is bad, which is a moot point when finally the dinosaurs escape and a bunch of crows envelop screweyes and apparently completely eat him. oh yeah, that's not violent at all! we're back makes no sense, it's not fun, it's goofy, it's stupid, poorly written and contains some of the biggest plot holes ever committed to film. even for a kid's film... this is bad."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q09",
+        "retriever":"tfidf",
+        "question":"How does the reviewer describe the opening shot of Pittsburgh?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"i love the opening shot of pittsburgh (not baltimore, as another user commented).\" [IMDB_02506]; \"no doubt in honor of the original film's \"angels\" who \"haunted\" the pittsburgh pirates.\" [IMDB_03698]; \"the embarrassment comes from being from the city where they made it...pittsburgh pa!\" [IMDB_02777]; \"(hope it does well at the box office)\" [IMDB_01012]; \"the quality of the animation - especially the opening shot - is incredible.\" [IMDB_00974].",
+        "cited_review_ids":[
+            "IMDB_02506",
+            "IMDB_03698",
+            "IMDB_02777",
+            "IMDB_01012",
+            "IMDB_00974"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02506",
+                "review_text":"i just purchased and viewed the dvd of this film. the dvd transfer is from last year, 2001. this 1988 film is really a great little film. overlooked by most people. i saw it in the theater in 1988 and have loved it ever since. i love the opening shot of pittsburgh (not baltimore, as another user commented). makes pittsburgh look like one of the most beautiful cities in the world! and i must say, the tour of pitts on the garbage truck with [person] is a very scenic, interesting one! [person], as everyone else has said, gives a remarkable, wonderful performance. the dvd is a good transfer, with no extras, but a widescreen format. i recommend it to those who love the movie."
+            },
+            {
+                "review_id":"IMDB_03698",
+                "review_text":"one piece of trivia that is often forgotten about this family film is one of business. at the time, in 1994, this movie held the record for the biggest movie premiere in motion picture history (and may continue to hold). it was held in pittsburgh, pennsylvania - no doubt in honor of the original film's \"angels\" who \"haunted\" the pittsburgh pirates. in this remake they \"haunt\" the california angels. anyway, the premiere was held at the long gone three rivers stadium which was the home of the pittsburgh pirates and the pittsburgh steelers at the time (the pirates are now housed in pnc park and the steelers at heinz field). the premiere was held on a movie screen that was five stories in height inside the stadium and held (and may even continue to hold) the record for the largest movie premiere in history, shown to 60,000 fans. [person], [person] and [person] were all in attendance to the admiration of thousands of sports fans."
+            },
+            {
+                "review_id":"IMDB_02777",
+                "review_text":"why?!! this was an insipid, uninspired and embarrassing film. the embarrassment comes from being from the city where they made it...pittsburgh pa! why did they let these people do such a baaaaad movie there? when this movie was originally to be released...it was more of a romantic comedy...and no robo-anything. that all got changed along with cuteness courtesy of disney. why???? they did a terrible interpretation of this classic comic character. seeing [person] make fun of his own movies was not fun either. sheesh!!"
+            },
+            {
+                "review_id":"IMDB_01012",
+                "review_text":"this movie is a lot of fun. the actors really make the movie go the distance though. without giving away the plot, i would describe it as a new princess bride cult favorite that should stand the test of time. you get to see a whole different side to [person] in this movie! (worth the price of admission just for that!) all the elements are there from adventure to romance, and well placed comedy. people of all ages will enjoy it. (my parents even did!) good special effects, may be scary for the little ones. good date movie. great for some escapism. deserves an a. (hope it does well at the box office)"
+            },
+            {
+                "review_id":"IMDB_00974",
+                "review_text":"white man + progress + industrialization = bad. first nations + nature + animals = good. simple formula. actually, in past days the same kind of propaganda was used to defend the status quo; now it is used to attack it. however, that being said, i think the movie does succeed in overcoming hackneyed politicization because it plays to the themes of freedom and original nature in a way that appeals to everyone. you may not be onside with the movie's rubbishy revisionism of how the west was won, er lost. but anyone can feel a sense of longing for the days when horses could run free on the western plains. (the movie also conveniently sidesteps the fact that there were no horses in america before the evil white man brought them there). anyway, i liked it. the quality of the animation - especially the opening shot - is incredible."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q09",
+        "retriever":"word2vec",
+        "question":"How does the reviewer describe the opening shot of Pittsburgh?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"i love the opening shot of pittsburgh (not baltimore, as another user commented).\" [IMDB_02506]; \"it is right above [person], the only difference is that it missing ice t. the scene where he does the chick with the carrott...priceless.\" [IMDB_04994].",
+        "cited_review_ids":[
+            "IMDB_02506",
+            "IMDB_04994"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02506",
+                "review_text":"i just purchased and viewed the dvd of this film. the dvd transfer is from last year, 2001. this 1988 film is really a great little film. overlooked by most people. i saw it in the theater in 1988 and have loved it ever since. i love the opening shot of pittsburgh (not baltimore, as another user commented). makes pittsburgh look like one of the most beautiful cities in the world! and i must say, the tour of pitts on the garbage truck with [person] is a very scenic, interesting one! [person], as everyone else has said, gives a remarkable, wonderful performance. the dvd is a good transfer, with no extras, but a widescreen format. i recommend it to those who love the movie."
+            },
+            {
+                "review_id":"IMDB_04994",
+                "review_text":"this movie may be the worst movie i have ever seen. basically it is right above [person], the only difference is that it missing ice t. the scene where he does the chick with the carrott...priceless. oh yeah they made a second one, genius"
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q10",
+        "retriever":"tfidf",
+        "question":"What made the spoof horror film enjoyable despite its low budget?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"i have seen many great low-budget films....in fact some of the best horror classics of all time were low-budget.\" [IMDB_02999]; \"nod to contemporary big budget horror films such as \"i am legend\" (the vincent price version was much better) this film really stands out.\" [IMDB_00853]; \"the team behind this got their stuff together for the sequel and put out a solid, thoroughly enjoyable, hilarious and creative comedy that will keep everyone on the edge of their seats the whole way through.\" [IMDB_01868]; \"i watched it, not really expecting much from an obviously low budget production.\" [IMDB_03873].",
+        "cited_review_ids":[
+            "IMDB_02999",
+            "IMDB_00853",
+            "IMDB_01868",
+            "IMDB_03873"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02999",
+                "review_text":"i would have given this less than a 1 rating if it were possible. the entire film should have been left on the cutting-room floor. what a pathetic waste of time, money and effort! let's see...assemble the prettiest cast you can find (which of course is in direct proportion to the amount of talent they lack)...throw together the thinnest plot you can dig up...and viola! an abominable piece of trash that the director [person] should be ashamed to put their name on. how much worse can the horror genre get? and don't use \"low budget\" as an excuse...i have seen many great low-budget films....in fact some of the best horror classics of all time were low-budget. if you don't have the talent and ingenuity to make a good horror film, then for god's sake don't make one at all!!!"
+            },
+            {
+                "review_id":"IMDB_00853",
+                "review_text":"i remember seeing this film in the theater and liking it. i happened to stumble upon it on fear net last month and watched it again and found it better with age. first of all for those of you who describe this as 80s cheese if you objectively compare it with the horror flicks of the past 2 decades it compares quite well if stacked up against films in its unique horror sub genre which i would term action\/horror as opposed to psychological horror such as \"the shining\" or \"the exorcist\". furthermore for its budget this film really delivers the goods (or in this instance bad). the film actually has some character development and gives enough of a history of the infamous hull house to get the atmosphere right before the characters set foot in the front door. the film also has several hilarious one liners and gives the appropriate mood that a creepy horror flick should have. if you compare nod to contemporary big budget horror films such as \"i am legend\" (the vincent price version was much better) this film really stands out. modern horror flicks have become almost completely dominated by cgi. most have no plot or character devel at all and are completely predictable. the special effects dominate these movies from start to finish and the characters are 24k plastic. if this is 80s horror cheese i'll take it over 95% of current entries in the genre. on a closing note seeing nod again made me remember the beautiful [person] and wonder why i have not seen her in more films horror or otherwise. [person] on the odd chance that you read this- i think you are gorgeous and should have been in more films. lastly, if you like action horror flicks you will probably like this one a lot."
+            },
+            {
+                "review_id":"IMDB_01868",
+                "review_text":"now this is more like it! the first movie had some iffy dialogue and some weaker acting, but it seems like the team behind this got their stuff together for the sequel and put out a solid, thoroughly enjoyable, hilarious and creative comedy that will keep everyone on the edge of their seats the whole way through. seriously, this is just full of great stuff, brimming with creativity, and it's less of a spoof on 80s movies at the same time. the scenes in hell are great, and so are the ones in heaven. there's really no shortage to the mad-cap adventurous romp that this one promises, and you will never see another movie like this. even the hammy final act of the movie isn't as bad as the first one, being generally heartwarming and enjoyable in its extremely cliché repertoire of family fun movie bliss. and even keanu reeves, despite looking about 30, isn't that bad here. sounds like a good deal to me."
+            },
+            {
+                "review_id":"IMDB_03873",
+                "review_text":"i got this as part of a competition prize. i watched it, not really expecting much from an obviously low budget production. i laughed myself sick!there are obvious references to other films in the horror genre - texas chain saw massacre, friday 13th etc. all the standard clichés were there - long drive through partially arid and somehow menacing countryside, inbred red-necks, mysterious vehicles tracking you - throw in some really good humorous scenes (siphoning petrol from the camper-van) and dialogue (\"f*****g virgin? that's got to be an oxymoron..\" and you have one of the best spoof horror films for years. i particularly liked the way our reluctant hero used his stress-related nose-bleed to great advantage.."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q10",
+        "retriever":"word2vec",
+        "question":"What made the spoof horror film enjoyable despite its low budget?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"there are great christian films, with extremely low budgets, but this film is not one of them.\" [IMDB_04243]; \"nod to contemporary big budget horror films such as \"i am legend\" (the vincent price version was much better) this film really stands out.\" [IMDB_00853]; \"this film, as low budget as it may be, is one of the best psychological thrillers i've ever seen.\" [IMDB_04957]; \"not even worthy of a low budget tv movie\" [IMDB_02237].",
+        "cited_review_ids":[
+            "IMDB_04243",
+            "IMDB_00853",
+            "IMDB_04957",
+            "IMDB_02237"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_04243",
+                "review_text":"first off there is nothing wrong with studying daniel, revelation, [person], [person] and other prophetic scriptures. there is also nothing wrong with making a film such as this to attempt to present the gospel message. so my qualms with this movie are not in either its sincerity or aspirations. as a christian, though an amillenialist, i believe there will be a great tribulation and i believe christ will return as he said as much. so even though i have disagreement with this film about the rapture that is not why i rate this movie so low. no, what makes me rate this movie so low is not its sincerity or its message, but rather its lack of production values, awful script, mediocre acting, and pitiful fx. this movie ranks down there with some of the cheesiest scifi fodder of the 1950s. no, this movie ranks down there with plan 9 from [person]. this movie failed to age well and was probably dated by the time they made a sequel. the apocalypse genre film producers could have learned how not to make an end times film from this, but they failed. the left behind series, the apocalypse series, and the omega code series all failed to learn from this because they addressed the fx problems and the dated look problem, but their scripts are still poor, and their acting is wooden. there are great christian films, with extremely low budgets, but this film is not one of them. i'm surprised the mst3k crew never lampooned this one."
+            },
+            {
+                "review_id":"IMDB_00853",
+                "review_text":"i remember seeing this film in the theater and liking it. i happened to stumble upon it on fear net last month and watched it again and found it better with age. first of all for those of you who describe this as 80s cheese if you objectively compare it with the horror flicks of the past 2 decades it compares quite well if stacked up against films in its unique horror sub genre which i would term action\/horror as opposed to psychological horror such as \"the shining\" or \"the exorcist\". furthermore for its budget this film really delivers the goods (or in this instance bad). the film actually has some character development and gives enough of a history of the infamous hull house to get the atmosphere right before the characters set foot in the front door. the film also has several hilarious one liners and gives the appropriate mood that a creepy horror flick should have. if you compare nod to contemporary big budget horror films such as \"i am legend\" (the vincent price version was much better) this film really stands out. modern horror flicks have become almost completely dominated by cgi. most have no plot or character devel at all and are completely predictable. the special effects dominate these movies from start to finish and the characters are 24k plastic. if this is 80s horror cheese i'll take it over 95% of current entries in the genre. on a closing note seeing nod again made me remember the beautiful [person] and wonder why i have not seen her in more films horror or otherwise. [person] on the odd chance that you read this- i think you are gorgeous and should have been in more films. lastly, if you like action horror flicks you will probably like this one a lot."
+            },
+            {
+                "review_id":"IMDB_04957",
+                "review_text":"this film, as low budget as it may be, is one of the best psychological thrillers i've ever seen. if you accept that it's low budget from the start, you can appreciate just how good of a story it is, how very well written the script is, and how great the filmmaker was to produce something so wonderful with so little money. all the elements of a great film are here. the visuals, though shot on digital, were gorgeous in places. the bizarre, dreamy feel of the film is captured particularly well in the scene with the talking dog, that scene was just amazing. it's such a trippy piece of work, but not done in a pretentious way, and because of that i have a whole lot of respect for this film. it comes highly recommended to anyone looking for something unique and captivating, and different from much of the repetitive films that are out there."
+            },
+            {
+                "review_id":"IMDB_02237",
+                "review_text":"i thought this was a sequel of some sorts, and it is meant to be to the original from 1983. but a sequel is not taking the original plot and destroying it. i actually had very little expectations to this movie, but i just wasted 95 minutes of life. no suspense - i actually feel clairvoyant, poor acting, and so filled with technical errors, so i as a computer geek just couldn't believe it. they have tried to make it a mix between a generic war movie and 24 hours. but this is not even worthy of a low budget tv movie. do not see this movie, this is a complete waste of time. instead get the original. the theme is still valid. don't let to much power into a machine. and the acting and plot is far more exiting and compelling."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q11",
+        "retriever":"tfidf",
+        "question":"How did the ending of the realistic friendship film affect the reviewer?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"i like a happy ending as much as the next guy, but sometimes it's better to portray things in a more realistic manner, and i thought brokedown palace did this very well.\" [IMDB_02721]; \"terrible acting, dialogue that was unimaginative and pathetic (let alone completely inappropriate for supposedly being in the 1800s), and oh, did i mention a battery pack prominently displayed on the back of one of the characters?\" [IMDB_01430]; \"i particularly liked the ending where the colonel recites the end of kipling's poem over the body of [person] and tells the \"untouchable\" \"you're a better man than i am [person] din\"they don't make movies of this character today.the only cast member that is still alive today is [person]\" [IMDB_02391]; \"The relationship of them become affect by the feeling of guilty and the investigation of the police.\" [IMDB_03588].",
+        "cited_review_ids":[
+            "IMDB_02721",
+            "IMDB_01430",
+            "IMDB_02391",
+            "IMDB_03588"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02721",
+                "review_text":"it's refreshing to see a movie that you think will end happily just like almost every other american movie, and then be surprised when that doesn't happen. i like a happy ending as much as the next guy, but sometimes it's better to portray things in a more realistic manner, and i thought brokedown palace did this very well. the ending, with one friend basically sacrificing herself for the other, thus redeeming her earlier poor behavior which got them into the situation in the first place, was very moving. i almost rather would have done without the last line, which proved that she didn't actually do the deed she confessed to, because that would have made the movie more about the friendship between the two girls, and less about the crime. whether she did it or not wasn't that important. the story itself bordered on the cliché, but the actresses kept my attention with their excellent performances. very realistic, very captivating. 7 out of 10."
+            },
+            {
+                "review_id":"IMDB_01430",
+                "review_text":"must have to agree with the other reviewer. this has got to be the worst movie, let alone western i have ever seen. terrible acting, dialogue that was unimaginative and pathetic (let alone completely inappropriate for supposedly being in the 1800s), and oh, did i mention a battery pack prominently displayed on the back of one of the characters? i was waiting for the boom mike to fall in the middle of a scene. and the ending? the least i can say is that it was consistent with the rest of the movie...completely awful. and yes, it did contain every cliché in the book from the slow walk down the empty dusty road to the laughable \"let's remember when\" shots when a main character dies. luckily i saw this on free tv. don't waste your time."
+            },
+            {
+                "review_id":"IMDB_02391",
+                "review_text":"i saw this picture in 1940 for $.11 and i would like to secure a dvd in 2006 the film was the greatest adventure of the time and,like all epics,is still an entertainment marvel (b&w and all)you get a sense of real bonded friendship in the chemistry between the actors and the performances of sam jaffe & eduardo cianelli are outstanding (this could not be done today i particularly liked the ending where the colonel recites the end of kipling's poem over the body of [person] and tells the \"untouchable\" \"you're a better man than i am [person] din\"they don't make movies of this character today.the only cast member that is still alive today is [person]"
+            },
+            {
+                "review_id":"IMDB_03588",
+                "review_text":"[person] ([person]) is a young and handsome drifter who arrives in a road bar. he meets the young, beautiful and unsatisfied wife [person] ([person]) and her old and fat husband [person] ([person]), owners of the bar. he trades his mechanical skills by some food and lodging, and has an affair with [person]. they both decide to kill [person], forging a car accident. the relationship of them become affect by the feeling of guilty and the investigation of the police. this masterpiece ends in a tragic way. the noir and neo-realistic movie of luchino [person] is outstanding. this is the first time that i watch this version of `the postman always rings twice'. i loved the 1946 version with [person], and the 1981 version, where [person] and [person] have one of the hottest sex scene in the history of the cinema, but this one is certainly the best. my vote is ten."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q11",
+        "retriever":"word2vec",
+        "question":"How did the ending of the realistic friendship film affect the reviewer?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"i like a happy ending as much as the next guy, but sometimes it's better to portray things in a more realistic manner, and i thought brokedown palace did this very well.\" [IMDB_02721]; \"i can't stress enough the importance of disregarding everything you have heard about this film and watching, as i did, with an open mind.\" [IMDB_00160]; \"the ending scenes from [person]'s turandot alone are worth the time to get there.\" [IMDB_00316].",
+        "cited_review_ids":[
+            "IMDB_02721",
+            "IMDB_00160",
+            "IMDB_00316"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02721",
+                "review_text":"it's refreshing to see a movie that you think will end happily just like almost every other american movie, and then be surprised when that doesn't happen. i like a happy ending as much as the next guy, but sometimes it's better to portray things in a more realistic manner, and i thought brokedown palace did this very well. the ending, with one friend basically sacrificing herself for the other, thus redeeming her earlier poor behavior which got them into the situation in the first place, was very moving. i almost rather would have done without the last line, which proved that she didn't actually do the deed she confessed to, because that would have made the movie more about the friendship between the two girls, and less about the crime. whether she did it or not wasn't that important. the story itself bordered on the cliché, but the actresses kept my attention with their excellent performances. very realistic, very captivating. 7 out of 10."
+            },
+            {
+                "review_id":"IMDB_00160",
+                "review_text":"pola x is a beautiful adaption of [person] '[person]; or, the ambiguities'. the comments on here surprise me, it makes me wonder what has led to the overwhelmingly negative reaction. the shock value is the least appealing thing about this film - a minor detail that has been blown out of proportion. the story is of [person]'s downfall - and the subsequent destruction of those around him - which is overtly demonstrated in his features, demeanour and idiolect. the dialogue and soundtrack set this film apart from any other i have seen, and turn a fundamentally traditional storyline with controversial twists into an unforgettably emotional epic. i can't stress enough the importance of disregarding everything you have heard about this film and watching, as i did, with an open mind. you will, i hope, be rewarded in the same way that i was. i felt on edge and nervous from around the half-hour mark, however the film is far from scary in any traditional sense. it will leave you with 1,000 thoughts, each of them at once troublesome and thrilling. i know i'm gushing here, but i feel the need to make up for the negative perception of this film. it's the best i've seen all year."
+            },
+            {
+                "review_id":"IMDB_00316",
+                "review_text":"\"yes, georgio\" is a light-hearted and enjoyable movie\/comedy that contains beautiful settings and beautiful music. it's not my favorite movie but it is a movie i have enjoyed seeing more than once. some reviewers suggested if one wished to enjoy [person], they would likely be better served by picking up an opera dvd. although, a full opera might be a better representation of pavarotti's operatic talents, oftentimes, an opera requires costumes and has story lines that completely hide the appearance and nature of the person. \"yes, georgio\" permits pavarotti to use his speaking voice and to exhibit a personality and character in ways an opera would not. many reviewers seemed to find the story unbelievable; i don't agree. enormously talented people can be both self-centered and charming - charming enough to captivate intelligent and beautiful people. additionally, people who are very different from one other often gain insights about themselves and grow in positive ways from interacting with people who stretch them or take them in directions they might not have chosen on their own. both georgio and [person] become more open to unexplored parts of themselves in relationship with the other. relax and let yourself go into a visually and aurally rewarding film with pavarotti at the peak of his vocal abilities. the ending scenes from [person]'s turandot alone are worth the time to get there."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q12",
+        "retriever":"tfidf",
+        "question":"What recurring theme does the reviewer identify in Descent?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"i couldn't identify with the thirtysomethings in the film, i felt that the story, characters, and movie in general were top notch.\" [IMDB_01739]; \"life itself and how people go about dealing with it, the highs and lows, and how they attempt to sometimes help others deal with their lives (which does not seem to work out very well).\" [IMDB_04089].",
+        "cited_review_ids":[
+            "IMDB_01739",
+            "IMDB_04089"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_01739",
+                "review_text":"this movie is by far one of my favorites. i saw it while in college in the early 90's, and while i couldn't identify with the thirtysomethings in the film, i felt that the story, characters, and movie in general were top notch. to the people who spoke negatively of indian summer, feel free to stick to your overblown armageddon-type movies and leave the movies with a great, wholesome story to those who can appreciate them."
+            },
+            {
+                "review_id":"IMDB_04089",
+                "review_text":"i was looking at the external reviews (ebert, etc.) for this film and they were all pretty much negative. however, after reading many of them, i noticed that they all made the same point. critics were upset that the film centers around what appears to be a senseless murder of an autistic child. certainly, this is a disturbing image. critics like [person] want a traditional detective story that uncovers why the killing happened and squarely places blame on the guilty. they want blame to be cast and resolved. well, that status-quo theme is kind of what the movie is parodying. just like society, the critics wanted a very quick resolution so they could move on to their next tragic opera. perhaps there is no simple question to be answered here? there is a whole lot more to what happened then what is on the surface. the film does not seek to rationalize what happens, but rather understand the why. what also steams me so much about these inane reviews is that all they look at in the way of performances is spacey and cheadle, who were both great (and generally are). but there are other great performances at work here other than just the two current icons of hollywood. gosling gives an incredible performance that really only somebody of his extreme talent could deliver. somehow, [person] is able to make the killer of an autistic child sympathetic. this irritates many, i am sure. however, if one watches the film, they see what leeland's motivation is, it is wrong, but it is not evil. malone is also on top of her game as yet another confused young character. basically, the killing of the child in this film is not the main theme of the movie. the main theme is life itself and how people go about dealing with it, the highs and lows, and how they attempt to sometimes help others deal with their lives (which does not seem to work out very well). there is a lot of good and bad in this world and how we handle each has direct impact on how much more good and bad will take place, and sometimes a confused attempt at doing good, can lead to a whole bunch more of bad. i think this is one of the more memorable films in sometime and has an ending that is as touching as anything in recent movie history. i strongly believe people should view this film, with an open mind."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q12",
+        "retriever":"word2vec",
+        "question":"What recurring theme does the reviewer identify in Descent?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"life itself and how people go about dealing with it, the highs and lows, and how they attempt to sometimes help others deal with their lives (which does not seem to work out very well).\" [IMDB_04089]; \"race-torn, though post-apartheid south africa is highly topical and the treatment of the theme is inspirational.\" [IMDB_00394].",
+        "cited_review_ids":[
+            "IMDB_04089",
+            "IMDB_00394"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_04089",
+                "review_text":"i was looking at the external reviews (ebert, etc.) for this film and they were all pretty much negative. however, after reading many of them, i noticed that they all made the same point. critics were upset that the film centers around what appears to be a senseless murder of an autistic child. certainly, this is a disturbing image. critics like [person] want a traditional detective story that uncovers why the killing happened and squarely places blame on the guilty. they want blame to be cast and resolved. well, that status-quo theme is kind of what the movie is parodying. just like society, the critics wanted a very quick resolution so they could move on to their next tragic opera. perhaps there is no simple question to be answered here? there is a whole lot more to what happened then what is on the surface. the film does not seek to rationalize what happens, but rather understand the why. what also steams me so much about these inane reviews is that all they look at in the way of performances is spacey and cheadle, who were both great (and generally are). but there are other great performances at work here other than just the two current icons of hollywood. gosling gives an incredible performance that really only somebody of his extreme talent could deliver. somehow, [person] is able to make the killer of an autistic child sympathetic. this irritates many, i am sure. however, if one watches the film, they see what leeland's motivation is, it is wrong, but it is not evil. malone is also on top of her game as yet another confused young character. basically, the killing of the child in this film is not the main theme of the movie. the main theme is life itself and how people go about dealing with it, the highs and lows, and how they attempt to sometimes help others deal with their lives (which does not seem to work out very well). there is a lot of good and bad in this world and how we handle each has direct impact on how much more good and bad will take place, and sometimes a confused attempt at doing good, can lead to a whole bunch more of bad. i think this is one of the more memorable films in sometime and has an ending that is as touching as anything in recent movie history. i strongly believe people should view this film, with an open mind."
+            },
+            {
+                "review_id":"IMDB_00394",
+                "review_text":"yes, maybe there are parts of this film which require suspending belief a little but that doesn't take anything away from the film's charm and wonder. it was shown as part of our town's youth film festival and was the organising committee's favourite. which is not surprising. the subject matter - coming together in a race-torn, though post-apartheid south africa is highly topical and the treatment of the theme is inspirational. of course, as the previous comment mentions the film does have its shortcomings, but the realism of the setting and the way the director treats his subject matter belies these shortcomings. i saw this with my wife and we returned the same evening with the children. a film to watch, meditate, discuss and act upon."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q13",
+        "retriever":"tfidf",
+        "question":"What production limitations does the reviewer associate with low-budget films?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"low budget\" [IMDB_02999]; \"you are going to get the trolls (or just ignorant people) who don't understand what constitutes a good film and rip on low budget work because they have no idea what went into it.\" [IMDB_03895]; \"the filmmakers obviously didn't know how to make the most of their low budget and the script seems as if it was turned out in one or two days.\" [IMDB_02141]; \"good acting, fine special effects, and comedy that transcends the \"gamer\" knowledge-base and do so on a low budget.\" [IMDB_02989].",
+        "cited_review_ids":[
+            "IMDB_02999",
+            "IMDB_03895",
+            "IMDB_02141",
+            "IMDB_02989"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02999",
+                "review_text":"i would have given this less than a 1 rating if it were possible. the entire film should have been left on the cutting-room floor. what a pathetic waste of time, money and effort! let's see...assemble the prettiest cast you can find (which of course is in direct proportion to the amount of talent they lack)...throw together the thinnest plot you can dig up...and viola! an abominable piece of trash that the director [person] should be ashamed to put their name on. how much worse can the horror genre get? and don't use \"low budget\" as an excuse...i have seen many great low-budget films....in fact some of the best horror classics of all time were low-budget. if you don't have the talent and ingenuity to make a good horror film, then for god's sake don't make one at all!!!"
+            },
+            {
+                "review_id":"IMDB_03895",
+                "review_text":"this film is one of the best shorts i've ever seen - and as i make it a point to be at all the major film festivals, i've seen a lot, especially of what the industry considers \"the best.\" i'm not a fan of monaghan. his acting generally tends to be overdone and uninteresting to me, his only decent performance being in lost, so i generally try to avoid his films. i did, however, happen to see this at a film festival a few years back and was completely awed. this director really knows what she's doing. of course, you are going to get the trolls (or just ignorant people) who don't understand what constitutes a good film and rip on low budget work because they have no idea what went into it. but luckily, from what i've seen, they are in the minority when it comes to this gem. let's not deny that the film was working on no budget, and that a couple of the supporting actors could still use work, because that's certainly true. the production value is very low, but what can you expect for a first real film from someone still in high school? pretend for a moment that the budget doesn't matter. if you take away a bit of the acting, the sound quality (which actually wasn't the fault of the filmmaker; i saw this at a festival and the sound was fine...i guarantee whoever made the dvd itself screwed up), and the fact it was shot on mini-dv, then what are you left with? the story, the visual composition and the soul of the film, which are indisputably flawless. nanavati can tell a story. that much is clear. she can write substance-heavy, engaging scripts better than most people in hollywood, create a shot list that perfectly compliments that story, and bring it to life in a fascinating, creative way that, were this higher budget, might have won awards. give it more experienced actors, better sound post-production, and 35mm instead of mini-dv and even the trolls couldn't complain. this girl is incredible, and keeping in mind that [person] was made a good few years ago, she's done some amazing work since. the trailer for dreams of an [person] shows that, and i can't wait to see the higher budget stuff she's done. 9\/10 stars, this is one hell of a movie from one hell of a filmmaker."
+            },
+            {
+                "review_id":"IMDB_02141",
+                "review_text":"[person] was like [person] in the fact no matter how poor the film he appeared in was, he would always maintain a sense of dignity and turn in a fine performance. \"the mad monster\" is no exception to that rule. it is by all standards a poor (if entertaining) film. the filmmakers obviously didn't know how to make the most of their low budget and the script seems as if it was turned out in one or two days. still, zucco is fine and believable as the mad scientist. the film itself is enjoyable on a camp level. normal horror movie fans for the most part won't take a liking to prc films. however, these \"poverty row\" productions have a small but loyal cult following. occasionally they would rise above their limitations with \"detour\" being the best example of this. usually they looked like this. for all its technically poor qualities, \"the mad monster\" is an amusing enough way to kill a rainy afternoon. the dvd from retromedia is recommended, as it pairs this with another prc production \"the black raven\", the original theatrical trailer, and best of all an interview with [person] talking about his role in this movie. (4\/10)"
+            },
+            {
+                "review_id":"IMDB_02989",
+                "review_text":"better than the original, \"the gamers: dorkness rising\" manages to pull off a funny comedy with good acting, fine special effects, and comedy that transcends the \"gamer\" knowledge-base and do so on a low budget. i've seen many low-budget films that have been terrible and almost none that have been as good as their high-budget counterparts. this film blows most mainstream movies away! parts are a bit weak (the bit with the pirates and ninjas -while funny- goes on a bit long without explanation and takes you out of the movie for a bit) but, overall, this is a very strong film. i'm very happy to say that i bought this film as soon as i saw it and brought it home. any chance we can look forward to another feature gamers movie from these guys? :)"
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q13",
+        "retriever":"word2vec",
+        "question":"What production limitations does the reviewer associate with low-budget films?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"promotional work that was done before its release as the main cause for it's low takings.\" [IMDB_01113]; \"lack of production values, awful script, mediocre acting, and pitiful fx\" [IMDB_04243]; \"it's not the best of films, but certainly not the worst of the budget films as described previously from the compilation war classics.\" [IMDB_03966]; \"a good tight production at around only 80 minutes, probably produced on a very limited budget, but a success, which should see fellowes directing again for the big screen.\" [IMDB_00368].",
+        "cited_review_ids":[
+            "IMDB_01113",
+            "IMDB_04243",
+            "IMDB_03966",
+            "IMDB_00368"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_01113",
+                "review_text":"based on the book \"space vampires\" by [person]. this is (in my humble opinion) one of the best pieces of sci-fi horror to come out of the eighties. the effects (done by ilm) still hold up by todays standards. the actors are mostly british and being british seem to give this film a greater depth of realism. the film was panned by the critics and sadly failed to do well at the box office on both sides of the atlantic. [person] blamed the promotional work that was done before its release as the main cause for it's low takings. but for whatever reason, it still does not detract from the fact that this is an excellent film with a great cast and well-paced plot. not to be over-looked."
+            },
+            {
+                "review_id":"IMDB_04243",
+                "review_text":"first off there is nothing wrong with studying daniel, revelation, [person], [person] and other prophetic scriptures. there is also nothing wrong with making a film such as this to attempt to present the gospel message. so my qualms with this movie are not in either its sincerity or aspirations. as a christian, though an amillenialist, i believe there will be a great tribulation and i believe christ will return as he said as much. so even though i have disagreement with this film about the rapture that is not why i rate this movie so low. no, what makes me rate this movie so low is not its sincerity or its message, but rather its lack of production values, awful script, mediocre acting, and pitiful fx. this movie ranks down there with some of the cheesiest scifi fodder of the 1950s. no, this movie ranks down there with plan 9 from [person]. this movie failed to age well and was probably dated by the time they made a sequel. the apocalypse genre film producers could have learned how not to make an end times film from this, but they failed. the left behind series, the apocalypse series, and the omega code series all failed to learn from this because they addressed the fx problems and the dated look problem, but their scripts are still poor, and their acting is wooden. there are great christian films, with extremely low budgets, but this film is not one of them. i'm surprised the mst3k crew never lampooned this one."
+            },
+            {
+                "review_id":"IMDB_03966",
+                "review_text":"it definitely fits the time period as the axis & allies were playing espionage games throughout most of north africa & the rest of the world. it's not the best of films, but certainly not the worst of the budget films as described previously from the compilation war classics. duncan\"cisco kid\" [person] was actually very good in one of his first feature films. i really enjoyed the performance of [person] (credited as parkyarkarkus). why he never got any bigger roles is beyond me. he played the perfect buddy\/partner role and saved the movie...imho. as said, this film was part of a budget package from superbox-mart entitled war classics. eight movies for eight bucks, which included other never-heard-from-films that has some decent stars trying to pay the bills. this script is...well, not so hot. the editing & cinematography is...worse. if you can by-pass all of that and want to see the future cisco kid & a great sidekick that sadly never fulfilled his true potential, definitely pick it up! otherwise, there's other ww2 films to watch. -thunderossa."
+            },
+            {
+                "review_id":"IMDB_00368",
+                "review_text":"another popular screening for a british picture at coalville's century theatre. a well crafted, solid drama with an ever developing plot and ongoing 'twists in the tale'...as the lies piled up! a masterclass of acting by a flawless cast, well marshaled by first time director [person]. outstanding performance, as usual, by [person] but good turns by all concerned including supporting actors [person] and [person]. our audience was engrossed by this film, which includes a couple of shock incidents which really make you 'jump'. a good tight production at around only 80 minutes, probably produced on a very limited budget, but a success, which should see fellowes directing again for the big screen. some publicity for the film seemed to suggest it was set in the 50s (as per [person] novel)but obviously this is not the case. recommended viewing."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q14",
+        "retriever":"tfidf",
+        "question":"What criticism does the reviewer make about the depiction of depression?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"[person] and [person] are also great in this movie, but [person] makes it a great depiction of young people trying to make it in new york.\" [IMDB_01551]; \"if she was supposed to be a depressive, i think the screenwriter and director neglected to research depressives before making this film because ricci's character was more a depiction of a self-centered, worthless sh!tbag than a victim and survivor of depression.\" [IMDB_02711]; \"the depiction of the hypocritical and sexually starved india is excellent.nothing more to this film.there is a lack of good dialogues(why was the movie in english??).\" [IMDB_02440]; \"the flamboyance combined with the fear of exposure produces the combination of yearning and fear that [person] has to 'step into the footlights', as he does when he makes the announcement about the imminent air raids, a scene that would otherwise be gratuitous, but that is both a symbolic and literal depiction of the man's inner torment.\" [IMDB_02297].",
+        "cited_review_ids":[
+            "IMDB_01551",
+            "IMDB_02711",
+            "IMDB_02440",
+            "IMDB_02297"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_01551",
+                "review_text":"this movie includes one of the best characters and dialog that [person] has ever played. [person] and [person] are also great in this movie, but [person] makes it a great depiction of young people trying to make it in new york."
+            },
+            {
+                "review_id":"IMDB_02711",
+                "review_text":"i found it almost impossible to empathize with ricci's character in this film. if she was supposed to be a depressive, i think the screenwriter and director neglected to research depressives before making this film because ricci's character was more a depiction of a self-centered, worthless sh!tbag than a victim and survivor of depression. the forced attempt at introspective narration was as ludicrous as the pained interactions between her and the people around her. sorry but i couldn't buy it. this is straight to video schlock. i'm glad i didn't pay to see this."
+            },
+            {
+                "review_id":"IMDB_02440",
+                "review_text":"the theme is controversial and the depiction of the hypocritical and sexually starved india is excellent.nothing more to this film.there is a lack of good dialogues(why was the movie in english??). there was lack of continuity and lack of passion\/emotion in the acting."
+            },
+            {
+                "review_id":"IMDB_02297",
+                "review_text":"what is worth mentioning that is omitted in the other reviews i have read here, is the subtext of how the law shaped the lives and behaviour of gays in the era portrayed in the film. while [person]'s character is evidently gay, he is not the only one: the often talked about mr. [person] is the other, and the reason that he is never seen, the reason alluded to that he has disappeared seems to be that he has been detained by the police for homosexual activity - a criminal offense in england at the time. we can read under the surface that this recent event has unsettled [person], [person]'s character: and we can also see in a passing remark by oxenby, the [person] character, the quick renunciation of any connection to such a person when the law is involved: the fear of association affects many of the characters, and is part of the portrait the film paints of a time and the people who inhabit it. the abandonment of [person] at the end by sir has been anticipated all the way through, if this subtext is included: it also makes sense of both the otherwise inexplicable omission of his [person] from the list of those he gives thanks to. the flamboyance combined with the fear of exposure produces the combination of yearning and fear that [person] has to 'step into the footlights', as he does when he makes the announcement about the imminent air raids, a scene that would otherwise be gratuitous, but that is both a symbolic and literal depiction of the man's inner torment. so while the drama is of the decline of [person]'s sir, a great deal of the tragedy of the film and play comes from the 'fatal flaw' of [person]'s gayness, and makes this a film about him, as the title suggests. the art direction, pacing and cinematic style of this film seem to come from another time, more distant than the eighties and, in some ways, even than the second world war. the implicit portrait of a society still clinging to an older moral order, and the sympathy of the character racked and ruined by the cruelties of that order, of necessity trapped in the enclosed world of the theatre; and the knowledge we have of how much of it all would be swept away after the war makes this film all the more poignant, for all its flaws."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q14",
+        "retriever":"word2vec",
+        "question":"What criticism does the reviewer make about the depiction of depression?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"the sequel does it's preaching at the expense of the comic relief.\" [IMDB_03953]; \"arquette was excellent as a young woman whose sister took her to a distant, unfamiliar place to shake her out of her depression over the violent deaths of her husband and son.\" [IMDB_01074].",
+        "cited_review_ids":[
+            "IMDB_03953",
+            "IMDB_01074"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_03953",
+                "review_text":"the biggest problem with this film is that it's nothing like [person]. the first film played upon every daydreamer's fantasy of being able to control ones surroundings as one sees fit. [person]'s experience though is entirely different. he has none of the control that [person] fools around with and instead the story centers around the power of belief. now this would have been fine, since the first film was preaching the same message. the problem is that the sequel does it's preaching at the expense of the comic relief. and to add insult to injury it also throws in politics into the plot. you get the distinct feeling that there is a clear message with this film, and it's main objective is not to make you laugh. to sum things up this movie is failed mixture of [person] \"the distinguished gentleman\" and [person] \"the ten commandments\". i'm not sure if [person] is at fault here, you get a sense that it's his character that limits his abilities as a comedian, the former news anchor [person] is not supposed to be funny, he's basically an antagonist made into a protagonist which in this case only adds to the confusion of what this movies message is supposed to be about."
+            },
+            {
+                "review_id":"IMDB_01074",
+                "review_text":"this movie was working toward two goals: to make a political point and to tell a scary adventure story. it's often difficult to do make a political point and still tell a good story (consider the highly political but rarely-entertaining final season of [person]). beyond rangoon finds a good balance between politics and storytelling. i already knew that [person] had won the 1991 nobel peace prize, and knew something about the oppressive political situation in burma, so the political message of the movie was mostly a dramatization of what i already knew. but i thought the movie did a good job of telling about [person] and the mostly-faceless dictators who have for years tried to silence her. the device of presenting an unfamiliar setting through the eyes of a character that viewers can identify with is fairly common, but it's quite well done in this movie. of course, the real measure of the movie was its entertainment value. arquette was excellent as a young woman whose sister took her to a distant, unfamiliar place to shake her out of her depression over the violent deaths of her husband and son. she is convincingly detached and depressed. her grieving condition gives her a clear reason for her distracted wanderings into the thick of a dangerous situation she does not understand, something she'd otherwise be much too intelligent to stumble into. once the dangers become so obvious that she can see through them even through the cloud of grief, she's trapped, with no easy escape. that sets her on a path of adventure where she needs her intelligence to survive. the writers deserve much credit for making her intelligent and resourceful enough to deal with numerous dangerous situations, while still finding a plausible reason for her to be foolish enough to get into trouble in the first place. the directing is strong also, keeping up the tension throughout the race to escape the forces of the dictatorship. this movie had additional impact on me and my wife because of other events of the same time period. we were preparing for a trip to india, and heard news reports of western tourists who had been taken hostage by a terrorist group in india. avoiding isolated terrorists in a peaceful democratic country is quite a different matter from escaping an oppressive dictatorship. but the movie and the news shared the element of avoiding danger in an unfamiliar country. that common characteristic gave the movie meaning beyond the strength of its own skillful storytelling. the movie illustrates the international tourist's worst nightmare."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q15",
+        "retriever":"tfidf",
+        "question":"What problem does the reviewer identify with combining tragic and comic elements?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"this is especially true during that vile little scene when the fencers are combining footwork with 80's pop.\" [IMDB_02206]; \"i couldn't identify with the thirtysomethings in the film, i felt that the story, characters, and movie in general were top notch.\" [IMDB_01739]; \"the greatest and most well thought out of the comic book genre.\" [IMDB_02295].",
+        "cited_review_ids":[
+            "IMDB_02206",
+            "IMDB_01739",
+            "IMDB_02295"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_02206",
+                "review_text":"this is a bad, bad movie. i'm an actual fencer: trust me when i say that this film's pretension of accuracy is just that. this is especially true during that vile little scene when the fencers are combining footwork with 80's pop. the ending is predictable, and the movie is a bore from start to finish. horrible."
+            },
+            {
+                "review_id":"IMDB_01739",
+                "review_text":"this movie is by far one of my favorites. i saw it while in college in the early 90's, and while i couldn't identify with the thirtysomethings in the film, i felt that the story, characters, and movie in general were top notch. to the people who spoke negatively of indian summer, feel free to stick to your overblown armageddon-type movies and leave the movies with a great, wholesome story to those who can appreciate them."
+            },
+            {
+                "review_id":"IMDB_02295",
+                "review_text":"[person] is to be considered quality when one speaks of superhero films. its predecessor, batman, in my opinion, is by far the greatest and most well thought out of the comic book genre. for one to say that [person] was disappointing, he or she has not fully watched the movie and considered the acting of [person] as the penguin. [person] and walken offer some memorable moments. the tale of batman is suppose to be dark and [person] has fulfilled how the comic portrays batman. [person] provides comic relief, action, suspense and fantasy; and it should not be viewed as 'crap', although we are all entitled to our own opinions."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q15",
+        "retriever":"word2vec",
+        "question":"What problem does the reviewer identify with combining tragic and comic elements?",
+        "answerable":true,
+        "answer":"According to the retrieved reviews, \"that the sequel does it's preaching at the expense of the comic relief.\" [IMDB_03953]; \"the tragic and comic elements clash and cancel out each other rather than make a harmonious whole.\" [IMDB_04330]; \"The film asks more questions than it answers, and it does confront it's target audience, whether they like it or not.\" [IMDB_02290]; \"it does offer some new tricks in the overdone vampire genre.\" [IMDB_04468].",
+        "cited_review_ids":[
+            "IMDB_03953",
+            "IMDB_04330",
+            "IMDB_02290",
+            "IMDB_04468"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_03953",
+                "review_text":"the biggest problem with this film is that it's nothing like [person]. the first film played upon every daydreamer's fantasy of being able to control ones surroundings as one sees fit. [person]'s experience though is entirely different. he has none of the control that [person] fools around with and instead the story centers around the power of belief. now this would have been fine, since the first film was preaching the same message. the problem is that the sequel does it's preaching at the expense of the comic relief. and to add insult to injury it also throws in politics into the plot. you get the distinct feeling that there is a clear message with this film, and it's main objective is not to make you laugh. to sum things up this movie is failed mixture of [person] \"the distinguished gentleman\" and [person] \"the ten commandments\". i'm not sure if [person] is at fault here, you get a sense that it's his character that limits his abilities as a comedian, the former news anchor [person] is not supposed to be funny, he's basically an antagonist made into a protagonist which in this case only adds to the confusion of what this movies message is supposed to be about."
+            },
+            {
+                "review_id":"IMDB_04330",
+                "review_text":"this comment is meant mainly as a warning to the people who might be attracted to the title by its ([person] user rating which i find frankly puzzling. the reasons why i didn't like this title are following: 1. the directer must have had some doubts whether to make [person] of a flick or a dark oedipian tragedy. as a result, in terms of genre, the film falls between two stools, as the tragic and comic elements clash and cancel out each other rather than make a harmonious whole. 2. the characters' motives and behaviors are incoherent and unconvincing. psychological truth and logic are sadly missing. 3. [person] casting. i don't blame the actors, for it is a hard thing to create a convincing character by acting alone, if there is scarce logic in the script. however, why is there an apparent age difference of about 15 years between the leading two actors, whose ages in the film can't differ by more than 3-4? 4. to me the film was poor entertainment primarily because of point 2. if you can't find a character you could sympathize with it is hard to follow the story with interest. when you finally learn the reason of what happened to the main protagonist, it turns out to make no sense. 5. some films apart from being entertaining are also thought-provoking. having seen this film, i began to wonder whether the thought the director tried to provoke was not that incestuous relationships could be perfectly wholesome and delightful. i cannot put any other construction on the ending. 6. the film is rife with totally unnecessary violence. violence in a film (and elsewhere) is a good thing, if it serves an important and worthy purpose. purposes can be different and i don't want to enter into this broad subject. let me just say i don't object to violence in such films as \"saving private ryan\", \"the passion of the christ\" or \"the pulp fiction\". in \"oldboy\" the scenes of torture and suffering are prolonged and graphic (or aural). what for? i do not know. personally, i don't derive any satisfaction from watching teeth being extracted with a hammer or hear a man cut off his tongue with scissors and then see him choking on his own blood etc. etc. 7. the film reminds me a little of japanese porno mangas in its fixation on incest and young asian girls' panties, urinating and the like. it appears there is a minority who actually enjoy this kind of thing. if you're one of them, you might find this film enjoyable. in short, i do not recommend this film either as entertainment or \"food for thought\". where it isn't silly, it is disgusting. don't waste your time."
+            },
+            {
+                "review_id":"IMDB_02290",
+                "review_text":"love [person], think she's one of the finest actresses of the modern era. descent seems to be more about self-empowerment than anything else. it's the consistent undertone in everything in the film. the dialog is flat, the characters seemingly intentionally bland and one sided. the only consistency is the representation of self-empowerment in the characters and rosario's journey from self empowerment to loss of empowerment and back again. pitching this as a rape classic isn't appropriate, and that's probably why so many people don't enjoy the film. the standard 'rape' audience wouldn't particularly like this film, and maybe that's the point? the film asks more questions than it answers, and it does confront it's target audience, whether they like it or not. there's a compelling relationship between the characters and the target audience and while the film doesn't slap the audience across the face with self-righteous audacity it does engage the viewer for what may or may not be, all the wrong reasons. descent is a good film which imho is severely under-rated."
+            },
+            {
+                "review_id":"IMDB_04468",
+                "review_text":"korean cinema has the ability to turn genres on its head, and the latest by the celebrated director [person]-wook park is a tale of a good pious priest who becomes a vampire. add a temptress leading him astray and a cast of eccentrics and you have a wonderful recipe. directed in part in a style similar to the \"sympathy\" trilogy it's as sumptuous as it is dark. steering clear of cliché it does offer some new tricks in the overdone vampire genre. its an existential movie trying to capture the moral conundrum of how exactly a person has to choose to live with their conditions rather than revel in the blood lust. however, the film doesn't take itself too seriously and there is boundless humour throughout. our leads play their roles to perfection, playing with our emotions and revelling in the dark humour. there are moments of reflection on the whole moral conundrums involved in the film but its never preachy. some might find it overlong and it can lull at points but it's worth giving it a chance to the end. if you like left field films then there are fewer better than this one of late. dark and engrossing, it will pull in a crowd. one i'd recommend you give a try."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q17",
+        "retriever":"word2vec",
+        "question":"What is the latest firmware version for the James Webb Space Telescope?",
+        "answerable":false,
+        "answer":"According to the retrieved reviews, \"before i saw this version, [person] was simply gibberish to me and i never tried to understand the elizabethan english.\" [IMDB_01649].",
+        "cited_review_ids":[
+            "IMDB_01649"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_01649",
+                "review_text":"i saw this version of hamlet on television many years ago, and have seen every other version since, whether television or movie. however, this is the one that remains the truest depiction of the story for me. most excellent [person] made hamlet *real* for me. before i saw this version, [person] was simply gibberish to me and i never tried to understand the elizabethan english. having seen [person]'s hamlet several times not only increased my knowledge of literature, but also that of my family. i promptly checked the play out of [person] and read it, and poured over the accompanying recording. [person]'s rendition attracted me to a deeper knowledge. and yet, i have been searing for a video of it for years and years to no avail. it gets a very high rating from viewers. why, then, has it not been released on video? it's the only hamlet that i'd invest in..."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q18",
+        "retriever":"tfidf",
+        "question":"What is the current electricity tariff for residential consumers in Haripur?",
+        "answerable":false,
+        "answer":"According to the retrieved reviews, \"no love, energy, electricity on screen\" [IMDB_04271]; \"a decade after \"frontline\" aired on the abc, near as i can tell, \"current affairs\" programmes are still using the same tricks over and over.\" [IMDB_03876].",
+        "cited_review_ids":[
+            "IMDB_04271",
+            "IMDB_03876"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_04271",
+                "review_text":"what a waste of time! i expected better from cameron diaz! i guess it wasn't really her fault for being in a terrible film. the film does not capture the beauty of europe.....and wasn't successful in leading the audience into suspense or wonder. weak attempt at storytelling and narrating -- dialogue is dull and wasn't able to convey what i sometimes think simplicity is beauty. no love, energy, electricity on screen. too bad!!!!!!!!1"
+            },
+            {
+                "review_id":"IMDB_03876",
+                "review_text":"even a decade after \"frontline\" aired on the abc, near as i can tell, \"current affairs\" programmes are still using the same tricks over and over. time after time, \"today tonight\" and \"a current affair\" are seen to be hiding behind the facade of journalistic professionalism, and yet they feed us nothing but tired stories about weight-loss and dodgy tradesmen, shameless network promotions and pointless celebrity puff-pieces. having often been subjected to that entertainment-less void between 'the simpsons' at 6:00 pm and 'sale of the century' (or 'temptation') at 7:00 pm, i was all too aware of the little tricks that these shows would use to attract ratings. fortunately, four rising comedians  [person], [person], santo [person] and [person]  were also all too aware of all this, and they crafted their frustrations into one of the most wickedly-hilarious media satires you'll ever see on television. the four entertainers had already met with comedic success, their previous most memorable television stint being on 'the late show,' the brilliant saturday night variety show which ran for two seasons from 1992-1993, and also featured fellow comedians [person], [person], [person] and judith lucy. \"frontline\" boasts an ensemble of colourful characters, each with their own distinct and quirky personality. the current-affairs show is headed by nicely-groomed [person] ([person]), an ambitious, pretentious, dim-witted narcissist. [person] works under the delusion that the show is serving a vital role for society  he is always adamant that they \"maintain their journalistic integrity\"  and his executive producers have excelled into getting him to believe just that. [person] is basically a puppet to bring the news to the people; occasionally he gets the inkling that he is being led along by the nose, but usually this thought is stamped out via appeals to his vanity or promises of a promotion. brooke [person] ([person]) is the senior female reporter on the show. she is constantly concerned about her looks and public profile, and, if the rumours are to be believed, she has had a romantic liaison with just about every male celebrity in existence. another equally amoral reporter, [person], is portrayed by [person], who memorably played inept solicitor [person] in the australian comedy classic, 'the castle.' [person] ([person]) is the line producer on the show, and the single shining beacon of morality on the \"frontline\" set. then there's the highly-amusing weatherman, [person] (santo [person]), [person]'s best friend and confidant. [person] makes a living out of always agreeing with [person]'s opinion, and of laughing uproariously at his jokes before admitting that he doesn't get them. for each of the shows three seasons, we are treated to a different ep, executive producer. [person] ([person]), who unfortunately passed away in 1995, runs the programme during season 1. he has a decent set of morals, and is always civil to his employees, and yet is more-than-willing to cast these aside in favour of high ratings. [person] ([person]) arrives on set in season 2, a hard-nosed, smooth-talking producer who knows exactly how to string [person] along; the last episode of the second season, when [person] finally gets the better of him, is a classic moment. graeme \"prowsey\" prowse ([person]), ep for the third season, is crude, unpleasant and unashamedly sexist. it's, therefore, remarkable that you eventually come to like him. with its cast of distinctive, exaggerated characters, \"frontline\" has a lot of fun satirising current-affairs programmes and their dubious methods for winning ratings. many of the episodes were shot quickly and cheaply, often implementing many plot ideas from recent real-life situations, but this never really detracts from the show's topicality ten years on. celebrity cameos come in abundance, with some of the most memorable appearances including [person], [person] and [person]. watch out for [person] hilarious appearance in the season 2 episode \"changing the face of current affairs,\" playing [person], an american hired by the network to reform the show. particularly in the third season, i noticed that \"frontline\" boasted an extremely gritty form of black humour, uncharacteristic for such a light-hearted comedy show. genuinely funny moments are born from brooke being surreptitiously bribed into having an abortion, murder by a crazed gunman and [person] treacherously betraying his best friend's hopes and dreams, only to be told that he is a good friend. the series' final minute  minus an added-scene during the credits, which was probably added just in case a fourth season was to be produced  was probably the greatest, blackest ending to a comedy series that i've yet seen. below is listed a very tentative list of my top five favourite \"frontline\" episodes, but, make no mistake, every single half-hour is absolutely hilarious and hard-hitting satire. 1) \"the siege\" (season 1) 2) \"give 'em enough rope\" (season 2) 3) \"addicted to fame\" (season 3) 4) \"basic instincts\" (season 2) 5) \"add sex and stir\" (season 1)"
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q20",
+        "retriever":"tfidf",
+        "question":"What is the current admission deadline for the University of Oxford computer science programme?",
+        "answerable":false,
+        "answer":"According to the retrieved reviews, \"3lbs is obviously just a self indulgent programme for [person] to be a producer\/moody deep doctor.\" [IMDB_04213].",
+        "cited_review_ids":[
+            "IMDB_04213"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_04213",
+                "review_text":"3lbs is obviously just a self indulgent programme for [person] to be a producer\/moody deep doctor. unlike house he has absolutely no personality and unlike grey's anatomy the brain surgery cases are't even interesting. this programme is supposed to be set in a leading centre for neurlogical cases - yet there's nothing interesting or exciting going on! not even the so called pathetic 'feud' between him and a rival adds anything to the show and neither do those hallucinations. in the pilot there was a brief glimpse into the leads's social life as a father - snooze! boring and pointless. this show is pants,there's a glut of medical dramas around at the moment and this does nothing to make it stand out as special."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    },
+    {
+        "question_id":"Q20",
+        "retriever":"word2vec",
+        "question":"What is the current admission deadline for the University of Oxford computer science programme?",
+        "answerable":false,
+        "answer":"According to the retrieved reviews, \"he wiped out illiteracy and set up new free universities.\" [IMDB_00722].",
+        "cited_review_ids":[
+            "IMDB_00722"
+        ],
+        "cited_evidence":[
+            {
+                "review_id":"IMDB_00722",
+                "review_text":"this documentary (now available free on video.google.com) is a fantastic demonstration of the power of ordinary people to overcome injustice. everyone must see this. chavez was elected in a landslide vote in 1998. his platform was to divert the fantastic oil wealth from the 20% middle class to the 80% poor. he banned foreign drift net fishing in venezuelan waters. he sent 10,000 cuban doctors to the slums to treat the sick for free. he wiped out illiteracy and set up new free universities. but it was his 30% tax on oil company profits that got him in trouble with the [person] administration. in 2002, while irish film makers [person] and donnacha o'briain were interviewing [person] inside the presidential palace about his social programs, a cia backed coup was launched. with the cameras rolling, [person] was captured and flown out of the country. it was announced on national tv that he had 'resigned'. but the poor of venezuela didn't believe the media. they went to the palace in their millions and demanded that [person] be returned. in the face of such overwhelming numbers, the military turned on the coup leaders and the plotters fled to the us. [person] was rescued by military helicopter and returned to jubilation."
+            }
+        ],
+        "total_claims":null,
+        "supported_claims":null,
+        "unsupported_claims":null
+    }
+]

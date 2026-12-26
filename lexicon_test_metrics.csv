@@ -1,0 +1,2 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1
+Lexicon-Based,0.672,0.6804175617615467,0.6719999999999999,0.6681290573246346

@@ -1,0 +1,10 @@
+Metric,Value
+Total Expected PII,12.0
+Correctly Detected PII,12.0
+Missed PII,0.0
+False Positives,0.0
+Leaked PII,0.0
+Precision (%),100.0
+Recall / Detection Rate (%),100.0
+F1-Score (%),100.0
+Leakage Rate (%),0.0

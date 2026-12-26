@@ -1,0 +1,3 @@
+Retriever,Unanswerable Questions,Correct Abstentions,Incorrect Answers to Unanswerable,Abstention Rate,Answerable Questions,False Abstentions,Answerable Response Rate
+tfidf,5,3,2,0.6,15,0,1.0
+word2vec,5,3,2,0.6,15,0,1.0

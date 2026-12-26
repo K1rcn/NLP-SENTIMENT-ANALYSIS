@@ -1,0 +1,3 @@
+Dataset,Total Reviews,Padded Reviews,Truncated Reviews,Exact Length Reviews,Truncation Percentage
+Training,3998,2994,999,5,24.987493746873437
+Validation,500,372,128,0,25.6

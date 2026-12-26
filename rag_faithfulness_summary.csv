@@ -1,0 +1,3 @@
+Retriever,Total Passages,Supported Passages,Unsupported Passages,Passage Faithfulness
+TF-IDF,55,55,0,1.0
+Weighted Word2Vec,48,48,0,1.0

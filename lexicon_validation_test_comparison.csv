@@ -1,0 +1,3 @@
+Model,Dataset,Accuracy,Macro Precision,Macro Recall,Macro F1
+Lexicon-Based,Validation,0.704,0.713983619763695,0.704,0.7005067102685727
+Lexicon-Based,Testing,0.672,0.6804175617615467,0.6719999999999999,0.6681290573246346

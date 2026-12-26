@@ -1,0 +1,11 @@
+Test ID,Original Text,Masked Text,Expected PII,Detected PII,Correctly Detected,Missed PII,False Positives,Leaked PII,Missed Identifiers,Leaked Identifiers
+1,My name is John Smith and I loved this movie.,My name is [PERSON] and I loved this movie.,1,1,1,0,0,0,[],[]
+2,Contact me at sara@example.com for more details.,Contact me at [EMAIL] for more details.,1,1,1,0,0,0,[],[]
+3,My phone number is 03001234567.,My phone number is [PHONE].,1,1,1,0,0,0,[],[]
+4,Emily Brown recommended this movie.,[PERSON] recommended this movie.,1,1,1,0,0,0,[],[]
+5,Send your feedback to reviewer@example.org.,Send your feedback to [EMAIL].,1,1,1,0,0,0,[],[]
+6,You can call me at +92 300 1234567.,You can call me at [PHONE].,1,1,1,0,0,0,[],[]
+7,David Wilson watched this movie with me.,[PERSON] watched this movie with me.,1,1,1,0,0,0,[],[]
+8,My email is alex123@example.net.,My email is [EMAIL].,1,1,1,0,0,0,[],[]
+9,Please contact me at 0312-9876543.,Please contact me at [PHONE].,1,1,1,0,0,0,[],[]
+10,My name is Sarah Johnson. Email me at sarah@example.com or call 03331234567.,My name is [PERSON]. Email me at [EMAIL] or call [PHONE].,3,3,3,0,0,0,[],[]

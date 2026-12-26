@@ -1,0 +1,152 @@
+[
+  {
+    "question_id": "Q01",
+    "question": "What makes the verbal battles between the two former vaudeville performers enjoyable?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_04762"
+    ]
+  },
+  {
+    "question_id": "Q02",
+    "question": "What crime-related problems does the ageing police officer encounter?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_00240"
+    ]
+  },
+  {
+    "question_id": "Q03",
+    "question": "Why does the reviewer criticize the final installment of the Koyaanisqatsi trilogy?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_00448"
+    ]
+  },
+  {
+    "question_id": "Q04",
+    "question": "What historical omission does the reviewer criticize in the Civil War film?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_03607"
+    ]
+  },
+  {
+    "question_id": "Q05",
+    "question": "What creatures inhabit the alien planet visited by space marines?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_03589"
+    ]
+  },
+  {
+    "question_id": "Q06",
+    "question": "How does the reviewer describe Fiona's performance?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_04483"
+    ]
+  },
+  {
+    "question_id": "Q07",
+    "question": "Why does the reviewer dislike the casting of the older male character?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_00668"
+    ]
+  },
+  {
+    "question_id": "Q08",
+    "question": "What criticism does the reviewer make about the evil neighbor in Cat in the Hat?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_00684"
+    ]
+  },
+  {
+    "question_id": "Q09",
+    "question": "How does the reviewer describe the opening shot of Pittsburgh?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_02506"
+    ]
+  },
+  {
+    "question_id": "Q10",
+    "question": "What made the spoof horror film enjoyable despite its low budget?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_03873"
+    ]
+  },
+  {
+    "question_id": "Q11",
+    "question": "How did the ending of the realistic friendship film affect the reviewer?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_04958"
+    ]
+  },
+  {
+    "question_id": "Q12",
+    "question": "What recurring theme does the reviewer identify in Descent?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_02290"
+    ]
+  },
+  {
+    "question_id": "Q13",
+    "question": "What production limitations does the reviewer associate with low-budget films?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_02325"
+    ]
+  },
+  {
+    "question_id": "Q14",
+    "question": "What criticism does the reviewer make about the depiction of depression?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_02711"
+    ]
+  },
+  {
+    "question_id": "Q15",
+    "question": "What problem does the reviewer identify with combining tragic and comic elements?",
+    "answerable": true,
+    "gold_review_ids": [
+      "IMDB_04330"
+    ]
+  },
+  {
+    "question_id": "Q16",
+    "question": "What is the current exchange rate between the Pakistani rupee and Japanese yen?",
+    "answerable": false,
+    "gold_review_ids": []
+  },
+  {
+    "question_id": "Q17",
+    "question": "What is the latest firmware version for the James Webb Space Telescope?",
+    "answerable": false,
+    "gold_review_ids": []
+  },
+  {
+    "question_id": "Q18",
+    "question": "What is the current electricity tariff for residential consumers in Haripur?",
+    "answerable": false,
+    "gold_review_ids": []
+  },
+  {
+    "question_id": "Q19",
+    "question": "What is the exact number of active satellites orbiting Earth today?",
+    "answerable": false,
+    "gold_review_ids": []
+  },
+  {
+    "question_id": "Q20",
+    "question": "What is the current admission deadline for the University of Oxford computer science programme?",
+    "answerable": false,
+    "gold_review_ids": []
+  }
+]

@@ -1,0 +1,2 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1
+Fine-Tuned DistilBERT,0.892,0.8922259221311475,0.892,0.8919844457601894

@@ -1,0 +1,2 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1
+TF-IDF + Naive Bayes,0.83,0.8302589229956285,0.83,0.8299666734679998

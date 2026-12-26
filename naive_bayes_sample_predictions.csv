@@ -1,0 +1,9 @@
+Sentence,Predicted Sentiment,Negative Probability,Positive Probability
+This movie was excellent.,positive,0.2554336338533587,0.7445663661466411
+This movie was terrible.,negative,0.8740098440154931,0.1259901559845071
+This movie was not good.,negative,0.5683688031634403,0.431631196836559
+This movie was not bad.,negative,0.7789680253104616,0.22103197468953859
+I really loved this movie.,positive,0.28969970774184145,0.7103002922581586
+I hated this boring movie.,negative,0.8391924363283739,0.16080756367162682
+The acting was good but the story was terrible.,negative,0.8149890399117782,0.185010960088222
+This is a movie.,negative,0.5370642671154153,0.4629357328845839

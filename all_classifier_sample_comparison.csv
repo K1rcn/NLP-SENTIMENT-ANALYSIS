@@ -1,0 +1,9 @@
+Sentence,Lexicon-Based,Naive Bayes,LSTM,DistilBERT
+This movie was excellent.,positive,positive,positive,positive
+This movie was terrible.,negative,negative,negative,negative
+This movie was not good.,negative,negative,negative,negative
+This movie was not bad.,positive,negative,negative,negative
+I really loved this movie.,positive,positive,negative,positive
+I hated this boring movie.,negative,negative,negative,negative
+The acting was good but the story was terrible.,positive,negative,negative,negative
+This is a movie.,positive,negative,negative,positive

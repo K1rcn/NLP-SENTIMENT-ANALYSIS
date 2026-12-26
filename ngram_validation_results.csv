@@ -1,0 +1,4 @@
+Model,N-gram Order,Validation Perplexity
+Unigram,1,624.7855260624191
+Bigram,2,1387.105438415092
+Trigram,3,8782.767797311508

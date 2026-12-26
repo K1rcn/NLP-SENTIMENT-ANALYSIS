@@ -1,0 +1,2 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1
+LSTM + Word2Vec,0.76,0.7643307957576941,0.76,0.7590129169076538

@@ -1,0 +1,15 @@
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Intermediate DistilBERT training checkpoints (>3 GB, not needed at runtime)
+distilbert_checkpoints/
+
+# Streamlit / editor / OS files
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
