@@ -83,6 +83,24 @@ import re
 
 import nltk
 
+def _ensure_nltk_data():
+    resources = [
+        ('tokenizers/punkt', 'punkt'),
+        ('tokenizers/punkt_tab', 'punkt_tab'),
+        ('taggers/averaged_perceptron_tagger', 'averaged_perceptron_tagger'),
+        ('taggers/averaged_perceptron_tagger_eng', 'averaged_perceptron_tagger_eng'),
+        ('corpora/wordnet', 'wordnet'),
+        ('corpora/sentiwordnet', 'sentiwordnet'),
+        ('corpora/omw-1.4', 'omw-1.4'),
+    ]
+    for path, package in resources:
+        try:
+            nltk.data.find(path)
+        except LookupError:
+            nltk.download(package, quiet=True)
+
+_ensure_nltk_data()
+
 import spacy
 
 from nltk.tokenize import word_tokenize
